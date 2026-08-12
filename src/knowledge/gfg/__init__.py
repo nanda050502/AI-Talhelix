@@ -1,0 +1,1 @@
+"""GeeksforGeeks repository adapter package."""

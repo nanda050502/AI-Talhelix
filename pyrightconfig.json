@@ -1,0 +1,11 @@
+{
+  "include": ["src", "agents", "tests"],
+  "typeCheckingMode": "standard",
+  "strict": [],
+  "executionEnvironments": [
+    {
+      "root": ".",
+      "extraPaths": ["src", "agents"]
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ------------------------------------------------------------------ */
+/*  Theme tokens                                                      */
+/* ------------------------------------------------------------------ */
+@layer base {
+  :root {
+    --bg: #f8fafc;
+    --bg-soft: #eef2f7;
+    --surface: #ffffff;
+    --surface-2: #f1f5f9;
+    --surface-3: #e2e8f0;
+    --text-strong: #0f172a;
+    --text: #334155;
+    --text-muted: #64748b;
+    --text-faint: #94a3b8;
+    --line: rgba(15, 23, 42, 0.08);
+    --line-strong: rgba(15, 23, 42, 0.14);
+    --aurora-1: #8b5cf6;
+    --aurora-2: #06b6d4;
+    --aurora-3: #ec4899;
+    --blob-opacity: 0.3;
+    --glow: rgba(124, 58, 237, 0.12);
+    color-scheme: light;
+  }
+
+  .dark {
+    --bg: #030712;
+    --bg-soft: #0b1120;
+    --surface: #0f172a;
+    --surface-2: #111c2f;
+    --surface-3: #1e293b;
+    --text-strong: #f1f5f9;
+    --text: #cbd5e1;
+    --text-muted: #94a3b8;
+    --text-faint: #64748b;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(255, 255, 255, 0.14);
+    --aurora-1: #8b5cf6;
+    --aurora-2: #06b6d4;
+    --aurora-3: #ec4899;
+    --blob-opacity: 0.35;
+    --glow: rgba(139, 92, 246, 0.16);
+    color-scheme: dark;
+  }
+
+  html {
+    font-feature-settings: "rlig" 1, "calt" 1;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Semantic utility classes (theme-aware)                            */
+/* ------------------------------------------------------------------ */
+@layer components {
+  .bg-app {
+    background-color: var(--bg);
+  }
+  .bg-surface {
+    background-color: var(--surface);
+  }
+  .bg-surface-2 {
+    background-color: var(--surface-2);
+  }
+  .text-strong {
+    color: var(--text-strong);
+  }
+  .text-muted {
+    color: var(--text-muted);
+  }
+  .text-faint {
+    color: var(--text-faint);
+  }
+  .line {
+    border-color: var(--line);
+  }
+  .line-strong {
+    border-color: var(--line-strong);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Custom scrollbar                                                  */
+/* ------------------------------------------------------------------ */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--surface-3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-faint);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Aurora background                                                 */
+/* ------------------------------------------------------------------ */
+.aurora-blob {
+  position: absolute;
+  filter: blur(100px);
+  opacity: var(--blob-opacity);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: auroraMesh 20s infinite ease-in-out alternate;
+}
+
+.aurora-blob-1 {
+  top: -10%;
+  left: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, var(--aurora-1) 0%, #6366f1 100%);
+}
+
+.aurora-blob-2 {
+  bottom: -10%;
+  right: -10%;
+  width: 50vw;
+  height: 50vw;
+  background: radial-gradient(circle, var(--aurora-2) 0%, #3b82f6 100%);
+}
+
+.aurora-blob-3 {
+  top: 40%;
+  left: 30%;
+  width: 40vw;
+  height: 40vw;
+  background: radial-gradient(circle, var(--aurora-3) 0%, var(--aurora-1) 100%);
+  animation-delay: -5s;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Keyframes                                                         */
+/* ------------------------------------------------------------------ */
+@keyframes auroraMesh {
+  0% {
+    transform: translate(0%, 0%) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate(10%, 15%) rotate(90deg) scale(1.2);
+  }
+  100% {
+    transform: translate(-10%, -10%) rotate(180deg) scale(1);
+  }
+}
+
+@keyframes auroraGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes checkDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Glassmorphism                                                     */
+/* ------------------------------------------------------------------ */
+.glass-card {
+  background: var(--surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-card-hover:hover {
+  background: var(--surface-2);
+  border-color: var(--line-strong);
+  box-shadow: 0 12px 40px 0 var(--glow);
+  transform: translateY(-2px);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Text gradients                                                    */
+/* ------------------------------------------------------------------ */
+.gradient-text {
+  background: linear-gradient(135deg, var(--text-strong) 0%, var(--text-muted) 50%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gradient-text-aurora {
+  background: linear-gradient(135deg, #a78bfa 0%, #f472b6 50%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Animated gradient border used by the chat input */
+.animate-aurora-gradient {
+  background-size: 300% 300%;
+  animation: auroraGradient 8s ease infinite alternate;
+}
+
+/* Staggered reveal */
+.reveal-in {
+  animation: fadeInUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Verification checkmark draw */
+.check-draw {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: checkDraw 0.5s ease forwards;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Reduced motion                                                    */
+/* ------------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  .aurora-blob,
+  .animate-aurora-gradient,
+  .reveal-in,
+  .check-draw,
+  .animate-pulse,
+  .animate-spin {
+    animation-duration: 0.001s !important;
+    animation-iteration-count: 1 !important;
+  }
+}

@@ -1,0 +1,6177 @@
+{
+  "root": "C:\\Users\\nnand\\Desktop\\AI Talhelix\\AI Talhelix",
+  "scanned_at": "2026-08-12T10:55:53",
+  "packages": [
+    "agents",
+    "evaluate_live_pipeline",
+    "scripts",
+    "src",
+    "tests",
+    "verify_pdf_assessment"
+  ],
+  "files": [
+    {
+      "rel_path": "AI_TALHELIX_GUIDE.md",
+      "suffix": ".md",
+      "size_bytes": 9282,
+      "line_count": 158,
+      "loc": 112,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "README.md",
+      "suffix": ".md",
+      "size_bytes": 1708,
+      "line_count": 51,
+      "loc": 30,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "agents/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 253,
+      "line_count": 6,
+      "loc": 5,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "agents"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/README.md",
+      "suffix": ".md",
+      "size_bytes": 1523,
+      "line_count": 35,
+      "loc": 24,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "agents/repository_intelligence/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 725,
+      "line_count": 22,
+      "loc": 17,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "agents.repository_intelligence"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/__main__.py",
+      "suffix": ".py",
+      "size_bytes": 186,
+      "line_count": 8,
+      "loc": 5,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "agents.repository_intelligence.__main__"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/analyzer.py",
+      "suffix": ".py",
+      "size_bytes": 6071,
+      "line_count": 172,
+      "loc": 147,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "GapAnalyzer",
+        "ModuleGap"
+      ],
+      "functions": [
+        "__init__",
+        "_best_match",
+        "_evaluate",
+        "_text",
+        "analyze"
+      ],
+      "module_name": "agents.repository_intelligence.analyzer"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/cli.py",
+      "suffix": ".py",
+      "size_bytes": 6931,
+      "line_count": 201,
+      "loc": 177,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_dump",
+        "_write",
+        "main",
+        "render_current_system",
+        "render_execution_plan",
+        "render_gap_analysis"
+      ],
+      "module_name": "agents.repository_intelligence.cli"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/manifest.py",
+      "suffix": ".py",
+      "size_bytes": 17211,
+      "line_count": 392,
+      "loc": 389,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": "agents.repository_intelligence.manifest"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/planner.py",
+      "suffix": ".py",
+      "size_bytes": 4755,
+      "line_count": 148,
+      "loc": 130,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "Task",
+        "TaskPlanner"
+      ],
+      "functions": [
+        "__init__",
+        "_acceptance",
+        "_complexity",
+        "_layer_name",
+        "_milestones",
+        "plan"
+      ],
+      "module_name": "agents.repository_intelligence.planner"
+    },
+    {
+      "rel_path": "agents/repository_intelligence/scanner.py",
+      "suffix": ".py",
+      "size_bytes": 10395,
+      "line_count": 299,
+      "loc": 268,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "FileRecord",
+        "ModuleRef",
+        "RepositoryScanner"
+      ],
+      "functions": [
+        "__init__",
+        "_as_dict",
+        "_build_graph",
+        "_count_loc",
+        "_find_cycles",
+        "_is_noise",
+        "_is_stub",
+        "_module_name",
+        "_parse_python",
+        "_record",
+        "_resolve_module",
+        "_walk",
+        "dfs",
+        "scan"
+      ],
+      "module_name": "agents.repository_intelligence.scanner"
+    },
+    {
+      "rel_path": "context/AI_ORCHESTRATION.md",
+      "suffix": ".md",
+      "size_bytes": 9077,
+      "line_count": 867,
+      "loc": 403,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/API_SPECIFICATION.md",
+      "suffix": ".md",
+      "size_bytes": 7808,
+      "line_count": 1038,
+      "loc": 497,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/CURRENT_SYSTEM.md",
+      "suffix": ".md",
+      "size_bytes": 3237,
+      "line_count": 82,
+      "loc": 53,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/DATABASE_ARCHITECTURE.md",
+      "suffix": ".md",
+      "size_bytes": 7992,
+      "line_count": 1028,
+      "loc": 475,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/DOMAIN_MODEL.md",
+      "suffix": ".md",
+      "size_bytes": 8253,
+      "line_count": 705,
+      "loc": 371,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/GAP_ANALYSIS.md",
+      "suffix": ".md",
+      "size_bytes": 3767,
+      "line_count": 103,
+      "loc": 64,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/MASTER_CONTEXT.md",
+      "suffix": ".md",
+      "size_bytes": 7838,
+      "line_count": 532,
+      "loc": 245,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/PRODUCT_VISION.md",
+      "suffix": ".md",
+      "size_bytes": 7464,
+      "line_count": 450,
+      "loc": 210,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/PROJECT_OVERVIEW.md",
+      "suffix": ".md",
+      "size_bytes": 7156,
+      "line_count": 470,
+      "loc": 212,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/PROMPT_ENGINEERING_GUIDE.md",
+      "suffix": ".md",
+      "size_bytes": 7595,
+      "line_count": 744,
+      "loc": 341,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/PROMPT_LIBRARY.md",
+      "suffix": ".md",
+      "size_bytes": 6309,
+      "line_count": 615,
+      "loc": 280,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/REPOSITORY_STRUCTURE.md",
+      "suffix": ".md",
+      "size_bytes": 8314,
+      "line_count": 824,
+      "loc": 430,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/SYSTEM_ARCHITECTURE.md",
+      "suffix": ".md",
+      "size_bytes": 8935,
+      "line_count": 740,
+      "loc": 377,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/TARGET_ARCHITECTURE.md",
+      "suffix": ".md",
+      "size_bytes": 11204,
+      "line_count": 276,
+      "loc": 208,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/WORKFLOW_ENGINE.md",
+      "suffix": ".md",
+      "size_bytes": 6771,
+      "line_count": 755,
+      "loc": 356,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/assesssment/ASSESSMENT_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 5840,
+      "line_count": 512,
+      "loc": 229,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/builder/ASSESSMENT_JSON_BUILDER.md",
+      "suffix": ".md",
+      "size_bytes": 3997,
+      "line_count": 377,
+      "loc": 173,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/coder/PROBLEM_CODER.md",
+      "suffix": ".md",
+      "size_bytes": 2345,
+      "line_count": 61,
+      "loc": 44,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/intent/INTENT_ANALYZER.md",
+      "suffix": ".md",
+      "size_bytes": 5946,
+      "line_count": 621,
+      "loc": 295,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/intent/INTENT_NORMALIZER.md",
+      "suffix": ".md",
+      "size_bytes": 7052,
+      "line_count": 893,
+      "loc": 430,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/intent/INTENT_VALIDATOR.md",
+      "suffix": ".md",
+      "size_bytes": 7173,
+      "line_count": 802,
+      "loc": 377,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/intent/REQUIREMENT_EXTRACTOR.md",
+      "suffix": ".md",
+      "size_bytes": 4383,
+      "line_count": 356,
+      "loc": 158,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/metadata/METADATA_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 5213,
+      "line_count": 480,
+      "loc": 214,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/CONSISTENCY_VALIDATOR.md",
+      "suffix": ".md",
+      "size_bytes": 9402,
+      "line_count": 738,
+      "loc": 332,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/ERROR_HANDLER.md",
+      "suffix": ".md",
+      "size_bytes": 7565,
+      "line_count": 754,
+      "loc": 347,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/FINAL_RELEASE_MANAGER.md",
+      "suffix": ".md",
+      "size_bytes": 6888,
+      "line_count": 650,
+      "loc": 295,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/JSON_SCHEMA_VALIDATOR.md",
+      "suffix": ".md",
+      "size_bytes": 7587,
+      "line_count": 734,
+      "loc": 332,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/PIPELINE_ORCHESTRATOR.md",
+      "suffix": ".md",
+      "size_bytes": 48906,
+      "line_count": 4434,
+      "loc": 2076,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/QUALITY_GATE.md",
+      "suffix": ".md",
+      "size_bytes": 8324,
+      "line_count": 752,
+      "loc": 343,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/RETRY_MANAGER.md",
+      "suffix": ".md",
+      "size_bytes": 7583,
+      "line_count": 706,
+      "loc": 322,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/STATE_MANAGER.md",
+      "suffix": ".md",
+      "size_bytes": 7462,
+      "line_count": 768,
+      "loc": 351,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/VALIDATION_ENGINE.md",
+      "suffix": ".md",
+      "size_bytes": 7883,
+      "line_count": 772,
+      "loc": 350,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/orchestration/WORKFLOW_MANAGER.md",
+      "suffix": ".md",
+      "size_bytes": 7010,
+      "line_count": 700,
+      "loc": 317,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/planner/ASSESSMENT_PLANNER.md",
+      "suffix": ".md",
+      "size_bytes": 7357,
+      "line_count": 690,
+      "loc": 318,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/planner/DIFFICULTY_PLANNER.md",
+      "suffix": ".md",
+      "size_bytes": 5447,
+      "line_count": 623,
+      "loc": 293,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/planner/MARKS_ALLOCATOR.md",
+      "suffix": ".md",
+      "size_bytes": 6831,
+      "line_count": 633,
+      "loc": 297,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/planner/TOPIC_DISTRIBUTOR.md",
+      "suffix": ".md",
+      "size_bytes": 6799,
+      "line_count": 722,
+      "loc": 343,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/questions/QUESTION_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 5285,
+      "line_count": 518,
+      "loc": 238,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/reference/REFERENCE_SOLUTION_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 2660,
+      "line_count": 150,
+      "loc": 78,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/repository/REPOSITORY_INTELLIGENCE.md",
+      "suffix": ".md",
+      "size_bytes": 3105,
+      "line_count": 153,
+      "loc": 69,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/repository/REPOSITORY_MANAGER.md",
+      "suffix": ".md",
+      "size_bytes": 0,
+      "line_count": 0,
+      "loc": 0,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/research/PROBLEM_RESEARCHER.md",
+      "suffix": ".md",
+      "size_bytes": 1690,
+      "line_count": 46,
+      "loc": 34,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/review/ASSESSMENT_REVIEWER.md",
+      "suffix": ".md",
+      "size_bytes": 7653,
+      "line_count": 710,
+      "loc": 341,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/review/QUESTION_REVIEWER.md",
+      "suffix": ".md",
+      "size_bytes": 7049,
+      "line_count": 661,
+      "loc": 309,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/review/STARTER_CODE_REVIEWER.md",
+      "suffix": ".md",
+      "size_bytes": 6537,
+      "line_count": 589,
+      "loc": 276,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/review/TESTCASE_REVIEWER.md",
+      "suffix": ".md",
+      "size_bytes": 7289,
+      "line_count": 656,
+      "loc": 314,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/starter_code/STARTER_CODE_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 5729,
+      "line_count": 501,
+      "loc": 240,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/testcase/HIDDEN_TEST_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 4917,
+      "line_count": 447,
+      "loc": 205,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/testcase/TESTCASE_GENERATOR.md",
+      "suffix": ".md",
+      "size_bytes": 6545,
+      "line_count": 1018,
+      "loc": 263,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "context/prompts/validator/ASSESSMENT_VALIDATOR.md",
+      "suffix": ".md",
+      "size_bytes": 5199,
+      "line_count": 546,
+      "loc": 252,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "docker-compose.yml",
+      "suffix": ".yml",
+      "size_bytes": 1526,
+      "line_count": 57,
+      "loc": 53,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "eval_output_assessment.json",
+      "suffix": ".json",
+      "size_bytes": 5364957,
+      "line_count": 1850,
+      "loc": 1850,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "evaluate_live_pipeline.py",
+      "suffix": ".py",
+      "size_bytes": 5553,
+      "line_count": 122,
+      "loc": 91,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "run_pipeline_evaluation"
+      ],
+      "module_name": "evaluate_live_pipeline"
+    },
+    {
+      "rel_path": "frontend/next-env.d.ts",
+      "suffix": ".ts",
+      "size_bytes": 228,
+      "line_count": 5,
+      "loc": 4,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/next.config.js",
+      "suffix": ".js",
+      "size_bytes": 140,
+      "line_count": 7,
+      "loc": 6,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/package-lock.json",
+      "suffix": ".json",
+      "size_bytes": 57781,
+      "line_count": 1704,
+      "loc": 1704,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/package.json",
+      "suffix": ".json",
+      "size_bytes": 661,
+      "line_count": 29,
+      "loc": 29,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/app/layout.tsx",
+      "suffix": ".tsx",
+      "size_bytes": 1506,
+      "line_count": 42,
+      "loc": 38,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/app/page.tsx",
+      "suffix": ".tsx",
+      "size_bytes": 13277,
+      "line_count": 367,
+      "loc": 336,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/components/agent-processing-states.tsx",
+      "suffix": ".tsx",
+      "size_bytes": 7084,
+      "line_count": 168,
+      "loc": 156,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/components/engineering-panel.tsx",
+      "suffix": ".tsx",
+      "size_bytes": 7752,
+      "line_count": 200,
+      "loc": 187,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/components/gradient-chat-input.tsx",
+      "suffix": ".tsx",
+      "size_bytes": 6309,
+      "line_count": 139,
+      "loc": 126,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/components/leetcode-workspace.tsx",
+      "suffix": ".tsx",
+      "size_bytes": 42351,
+      "line_count": 908,
+      "loc": 838,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/lib/api.ts",
+      "suffix": ".ts",
+      "size_bytes": 1773,
+      "line_count": 60,
+      "loc": 53,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/lib/types.ts",
+      "suffix": ".ts",
+      "size_bytes": 3312,
+      "line_count": 153,
+      "loc": 135,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/src/lib/utils.ts",
+      "suffix": ".ts",
+      "size_bytes": 169,
+      "line_count": 6,
+      "loc": 5,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/tailwind.config.ts",
+      "suffix": ".ts",
+      "size_bytes": 1349,
+      "line_count": 45,
+      "loc": 43,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "frontend/tsconfig.json",
+      "suffix": ".json",
+      "size_bytes": 542,
+      "line_count": 20,
+      "loc": 20,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "generated_pdf_assessment.json",
+      "suffix": ".json",
+      "size_bytes": 14219,
+      "line_count": 256,
+      "loc": 256,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "pyproject.toml",
+      "suffix": ".toml",
+      "size_bytes": 788,
+      "line_count": 37,
+      "loc": 31,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "pyrightconfig.json",
+      "suffix": ".json",
+      "size_bytes": 196,
+      "line_count": 11,
+      "loc": 11,
+      "is_py": false,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": ""
+    },
+    {
+      "rel_path": "scripts/check_providers.py",
+      "suffix": ".py",
+      "size_bytes": 4202,
+      "line_count": 121,
+      "loc": 99,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_configured_key",
+        "_probe",
+        "_probe_model",
+        "_report_row",
+        "main"
+      ],
+      "module_name": "scripts.check_providers"
+    },
+    {
+      "rel_path": "src/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 56,
+      "line_count": 1,
+      "loc": 1,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src"
+    },
+    {
+      "rel_path": "src/api/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 157,
+      "line_count": 6,
+      "loc": 4,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.api"
+    },
+    {
+      "rel_path": "src/api/app.py",
+      "suffix": ".py",
+      "size_bytes": 1972,
+      "line_count": 71,
+      "loc": 52,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_build_provider",
+        "_build_registry",
+        "create_app",
+        "root",
+        "unhandled"
+      ],
+      "module_name": "src.api.app"
+    },
+    {
+      "rel_path": "src/api/envelope.py",
+      "suffix": ".py",
+      "size_bytes": 1152,
+      "line_count": 45,
+      "loc": 35,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "error",
+        "now_iso",
+        "success"
+      ],
+      "module_name": "src.api.envelope"
+    },
+    {
+      "rel_path": "src/api/router.py",
+      "suffix": ".py",
+      "size_bytes": 10371,
+      "line_count": 268,
+      "loc": 235,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssessmentPayload",
+        "ExecuteRequest",
+        "GenerateRequest",
+        "GenerateV2Request"
+      ],
+      "functions": [
+        "build_router",
+        "create_engineering_pipeline",
+        "create_pipeline",
+        "execute",
+        "generate_assessment",
+        "generate_assessment_v2",
+        "health",
+        "pipeline_status",
+        "review",
+        "validate",
+        "validate_v2"
+      ],
+      "module_name": "src.api.router"
+    },
+    {
+      "rel_path": "src/authoring/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 933,
+      "line_count": 24,
+      "loc": 21,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.authoring"
+    },
+    {
+      "rel_path": "src/authoring/assessment_json_builder.py",
+      "suffix": ".py",
+      "size_bytes": 4902,
+      "line_count": 109,
+      "loc": 96,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssessmentJsonBuilder"
+      ],
+      "functions": [
+        "_question",
+        "build",
+        "from_package",
+        "validate"
+      ],
+      "module_name": "src.authoring.assessment_json_builder"
+    },
+    {
+      "rel_path": "src/authoring/constraint_generator.py",
+      "suffix": ".py",
+      "size_bytes": 3074,
+      "line_count": 88,
+      "loc": 70,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ConstraintGenerator",
+        "ConstraintSpec"
+      ],
+      "functions": [
+        "generate"
+      ],
+      "module_name": "src.authoring.constraint_generator"
+    },
+    {
+      "rel_path": "src/authoring/example_generator.py",
+      "suffix": ".py",
+      "size_bytes": 5229,
+      "line_count": 150,
+      "loc": 128,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ExampleCase",
+        "ExampleGenerator"
+      ],
+      "functions": [
+        "_explain",
+        "_inputs_for",
+        "generate",
+        "run_code",
+        "validate"
+      ],
+      "module_name": "src.authoring.example_generator"
+    },
+    {
+      "rel_path": "src/authoring/explanation_generator.py",
+      "suffix": ".py",
+      "size_bytes": 2769,
+      "line_count": 75,
+      "loc": 60,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ExplanationGenerator",
+        "ExplanationSpec"
+      ],
+      "functions": [
+        "generate"
+      ],
+      "module_name": "src.authoring.explanation_generator"
+    },
+    {
+      "rel_path": "src/authoring/story_generator.py",
+      "suffix": ".py",
+      "size_bytes": 3772,
+      "line_count": 108,
+      "loc": 90,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "StoryGenerator",
+        "StorySpec"
+      ],
+      "functions": [
+        "_subject",
+        "generate"
+      ],
+      "module_name": "src.authoring.story_generator"
+    },
+    {
+      "rel_path": "src/cache/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 115,
+      "line_count": 5,
+      "loc": 3,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.cache"
+    },
+    {
+      "rel_path": "src/cache/cache.py",
+      "suffix": ".py",
+      "size_bytes": 4080,
+      "line_count": 117,
+      "loc": 90,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "Cache",
+        "TTLCache"
+      ],
+      "functions": [
+        "__init__",
+        "__init__",
+        "__len__",
+        "_expired",
+        "_now",
+        "_purge",
+        "delete",
+        "delete",
+        "exists",
+        "exists",
+        "get",
+        "get",
+        "get_or_set",
+        "get_or_set",
+        "incr",
+        "set",
+        "set"
+      ],
+      "module_name": "src.cache.cache"
+    },
+    {
+      "rel_path": "src/config.py",
+      "suffix": ".py",
+      "size_bytes": 1436,
+      "line_count": 48,
+      "loc": 33,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "Settings"
+      ],
+      "functions": [
+        "cors_origin_list",
+        "get_settings"
+      ],
+      "module_name": "src.config"
+    },
+    {
+      "rel_path": "src/core/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 210,
+      "line_count": 6,
+      "loc": 4,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.core"
+    },
+    {
+      "rel_path": "src/core/base.py",
+      "suffix": ".py",
+      "size_bytes": 2236,
+      "line_count": 50,
+      "loc": 37,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "BaseEntity",
+        "TokenUsage"
+      ],
+      "functions": [
+        "utcnow"
+      ],
+      "module_name": "src.core.base"
+    },
+    {
+      "rel_path": "src/core/constants.py",
+      "suffix": ".py",
+      "size_bytes": 5017,
+      "line_count": 247,
+      "loc": 174,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AlgorithmCategory",
+        "AssessmentType",
+        "BloomLevel",
+        "Complexity",
+        "ConstraintType",
+        "DifficultyLevel",
+        "EntityStatus",
+        "ExportFormat",
+        "ExportStatus",
+        "GenerationStatus",
+        "Language",
+        "OrganizationType",
+        "PromptStatus",
+        "ProviderName",
+        "QuestionDifficulty",
+        "ReviewStatus",
+        "Severity",
+        "SubscriptionPlan",
+        "TestCaseCategory",
+        "TestCaseVisibility",
+        "UserRole",
+        "ValidationStatus",
+        "Visibility"
+      ],
+      "functions": [],
+      "module_name": "src.core.constants"
+    },
+    {
+      "rel_path": "src/engineering/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1140,
+      "line_count": 41,
+      "loc": 38,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.engineering"
+    },
+    {
+      "rel_path": "src/engineering/contracts.py",
+      "suffix": ".py",
+      "size_bytes": 4783,
+      "line_count": 144,
+      "loc": 101,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AcquisitionInsights",
+        "AcquisitionRecord",
+        "ComplexitySpec",
+        "EngineeringPackage",
+        "EngineeringTraceability",
+        "HiddenTestSpec",
+        "QualityScore",
+        "ReferenceSolutionSpec",
+        "StageTrace",
+        "StressTestReport",
+        "ValidationReport"
+      ],
+      "functions": [],
+      "module_name": "src.engineering.contracts"
+    },
+    {
+      "rel_path": "src/engineering/execution.py",
+      "suffix": ".py",
+      "size_bytes": 1537,
+      "line_count": 47,
+      "loc": 37,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "reference_expected_output",
+        "run_code_output"
+      ],
+      "module_name": "src.engineering.execution"
+    },
+    {
+      "rel_path": "src/engineering/gates.py",
+      "suffix": ".py",
+      "size_bytes": 2166,
+      "line_count": 58,
+      "loc": 48,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "GateViolation"
+      ],
+      "functions": [
+        "validate_gate"
+      ],
+      "module_name": "src.engineering.gates"
+    },
+    {
+      "rel_path": "src/engineering/graph_pipeline.py",
+      "suffix": ".py",
+      "size_bytes": 10339,
+      "line_count": 283,
+      "loc": 246,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "GraphState",
+        "LangGraphPipeline",
+        "PickleSerde"
+      ],
+      "functions": [
+        "__init__",
+        "_build_graph",
+        "_build_registry",
+        "_build_stages",
+        "_context_from_state",
+        "_next_or_end",
+        "_node_for",
+        "_result_from_state",
+        "_stage_order",
+        "compile",
+        "dumps_typed",
+        "generate",
+        "loads_typed",
+        "node",
+        "resume",
+        "route"
+      ],
+      "module_name": "src.engineering.graph_pipeline"
+    },
+    {
+      "rel_path": "src/engineering/pipeline.py",
+      "suffix": ".py",
+      "size_bytes": 6405,
+      "line_count": 202,
+      "loc": 186,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "EngineeringPipeline",
+        "PipelineResult"
+      ],
+      "functions": [
+        "__init__",
+        "__init__",
+        "_build_registry",
+        "_build_stages",
+        "_stage_names",
+        "as_dict",
+        "generate"
+      ],
+      "module_name": "src.engineering.pipeline"
+    },
+    {
+      "rel_path": "src/engineering/problems.py",
+      "suffix": ".py",
+      "size_bytes": 11294,
+      "line_count": 266,
+      "loc": 253,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_slugify",
+        "all_problem_slugs",
+        "lookup_problem"
+      ],
+      "module_name": "src.engineering.problems"
+    },
+    {
+      "rel_path": "src/engineering/router.py",
+      "suffix": ".py",
+      "size_bytes": 4035,
+      "line_count": 101,
+      "loc": 84,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ProviderRouter"
+      ],
+      "functions": [
+        "__init__",
+        "_spec_for",
+        "default_provider",
+        "describe",
+        "record",
+        "resolve",
+        "routing"
+      ],
+      "module_name": "src.engineering.router"
+    },
+    {
+      "rel_path": "src/engineering/stages/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1575,
+      "line_count": 42,
+      "loc": 40,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.engineering.stages"
+    },
+    {
+      "rel_path": "src/engineering/stages/acquire/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 405,
+      "line_count": 19,
+      "loc": 17,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.engineering.stages.acquire"
+    },
+    {
+      "rel_path": "src/engineering/stages/acquire/engine.py",
+      "suffix": ".py",
+      "size_bytes": 3362,
+      "line_count": 94,
+      "loc": 78,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AcquisitionEngine"
+      ],
+      "functions": [
+        "acquire",
+        "decide_mode"
+      ],
+      "module_name": "src.engineering.stages.acquire.engine"
+    },
+    {
+      "rel_path": "src/engineering/stages/acquire/modes.py",
+      "suffix": ".py",
+      "size_bytes": 3955,
+      "line_count": 103,
+      "loc": 90,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_source_refs",
+        "acquire_hybrid",
+        "acquire_original",
+        "acquire_search"
+      ],
+      "module_name": "src.engineering.stages.acquire.modes"
+    },
+    {
+      "rel_path": "src/engineering/stages/acquire/repositories.py",
+      "suffix": ".py",
+      "size_bytes": 3249,
+      "line_count": 94,
+      "loc": 76,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "RepositoryResult"
+      ],
+      "functions": [
+        "_insights_from_profile",
+        "search_repositories"
+      ],
+      "module_name": "src.engineering.stages.acquire.repositories"
+    },
+    {
+      "rel_path": "src/engineering/stages/acquisition.py",
+      "suffix": ".py",
+      "size_bytes": 2337,
+      "line_count": 52,
+      "loc": 40,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AcquisitionStage"
+      ],
+      "functions": [
+        "__init__",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.acquisition"
+    },
+    {
+      "rel_path": "src/engineering/stages/algorithm.py",
+      "suffix": ".py",
+      "size_bytes": 3707,
+      "line_count": 87,
+      "loc": 72,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AlgorithmStage"
+      ],
+      "functions": [
+        "_infer_data_structures",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.algorithm"
+    },
+    {
+      "rel_path": "src/engineering/stages/assembly.py",
+      "suffix": ".py",
+      "size_bytes": 1838,
+      "line_count": 42,
+      "loc": 35,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssemblyStage"
+      ],
+      "functions": [
+        "run"
+      ],
+      "module_name": "src.engineering.stages.assembly"
+    },
+    {
+      "rel_path": "src/engineering/stages/base.py",
+      "suffix": ".py",
+      "size_bytes": 1602,
+      "line_count": 53,
+      "loc": 40,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "EngineeringStage",
+        "StageContext"
+      ],
+      "functions": [
+        "__init__",
+        "run",
+        "with_variables"
+      ],
+      "module_name": "src.engineering.stages.base"
+    },
+    {
+      "rel_path": "src/engineering/stages/boilerplate.py",
+      "suffix": ".py",
+      "size_bytes": 8371,
+      "line_count": 190,
+      "loc": 178,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "BoilerplateStage"
+      ],
+      "functions": [
+        "build_starter_codes",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.boilerplate"
+    },
+    {
+      "rel_path": "src/engineering/stages/extractors.py",
+      "suffix": ".py",
+      "size_bytes": 3381,
+      "line_count": 98,
+      "loc": 79,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "extract_difficulty",
+        "extract_duration",
+        "extract_languages",
+        "extract_passing_score",
+        "extract_question_count",
+        "extract_title_from_request",
+        "extract_topics"
+      ],
+      "module_name": "src.engineering.stages.extractors"
+    },
+    {
+      "rel_path": "src/engineering/stages/hidden_tests.py",
+      "suffix": ".py",
+      "size_bytes": 5360,
+      "line_count": 152,
+      "loc": 122,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "HiddenTestStage"
+      ],
+      "functions": [
+        "_category_inputs",
+        "_is_lca",
+        "_is_nqueen",
+        "_is_twosum",
+        "_lca_inputs",
+        "_nqueen_inputs",
+        "_sum_inputs",
+        "_twosum_inputs",
+        "engineer_hidden_tests",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.hidden_tests"
+    },
+    {
+      "rel_path": "src/engineering/stages/intent.py",
+      "suffix": ".py",
+      "size_bytes": 2484,
+      "line_count": 62,
+      "loc": 53,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "IntentStage"
+      ],
+      "functions": [
+        "_enrich_intent",
+        "_fallback_intent",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.intent"
+    },
+    {
+      "rel_path": "src/engineering/stages/metadata.py",
+      "suffix": ".py",
+      "size_bytes": 2497,
+      "line_count": 70,
+      "loc": 60,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "MetadataStage"
+      ],
+      "functions": [
+        "run"
+      ],
+      "module_name": "src.engineering.stages.metadata"
+    },
+    {
+      "rel_path": "src/engineering/stages/package.py",
+      "suffix": ".py",
+      "size_bytes": 6096,
+      "line_count": 162,
+      "loc": 138,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "PackageStage"
+      ],
+      "functions": [
+        "_as_complexity",
+        "_as_hidden_matrix",
+        "_as_list",
+        "_as_records",
+        "_as_stress",
+        "_attach_validation",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.package"
+    },
+    {
+      "rel_path": "src/engineering/stages/plan.py",
+      "suffix": ".py",
+      "size_bytes": 1685,
+      "line_count": 50,
+      "loc": 41,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "entry_for",
+        "normalize_difficulty",
+        "plan_entries"
+      ],
+      "module_name": "src.engineering.stages.plan"
+    },
+    {
+      "rel_path": "src/engineering/stages/planning.py",
+      "suffix": ".py",
+      "size_bytes": 1653,
+      "line_count": 37,
+      "loc": 30,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "PlannerStage"
+      ],
+      "functions": [
+        "run"
+      ],
+      "module_name": "src.engineering.stages.planning"
+    },
+    {
+      "rel_path": "src/engineering/stages/questions.py",
+      "suffix": ".py",
+      "size_bytes": 14157,
+      "line_count": 264,
+      "loc": 229,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "QuestionStage"
+      ],
+      "functions": [
+        "_example_key",
+        "_topic_sample",
+        "_uniquify_examples",
+        "extract_explicit_problem_details",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.questions"
+    },
+    {
+      "rel_path": "src/engineering/stages/reference.py",
+      "suffix": ".py",
+      "size_bytes": 13079,
+      "line_count": 327,
+      "loc": 290,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ReferenceSolutionStage"
+      ],
+      "functions": [
+        "_build_lca_reference",
+        "_build_nqueens_reference",
+        "_build_reference_for",
+        "_build_samples",
+        "_build_sum_reference",
+        "_build_twosum_reference",
+        "_coder_reference",
+        "_coder_with_feedback",
+        "_failure_context",
+        "_llm_reference",
+        "run",
+        "verify_hidden",
+        "verify_reference"
+      ],
+      "module_name": "src.engineering.stages.reference"
+    },
+    {
+      "rel_path": "src/engineering/stages/repair.py",
+      "suffix": ".py",
+      "size_bytes": 3713,
+      "line_count": 85,
+      "loc": 72,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "RepairStage"
+      ],
+      "functions": [
+        "repair_package",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.repair"
+    },
+    {
+      "rel_path": "src/engineering/stages/research.py",
+      "suffix": ".py",
+      "size_bytes": 2904,
+      "line_count": 68,
+      "loc": 55,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ResearchStage"
+      ],
+      "functions": [
+        "run"
+      ],
+      "module_name": "src.engineering.stages.research"
+    },
+    {
+      "rel_path": "src/engineering/stages/review.py",
+      "suffix": ".py",
+      "size_bytes": 6135,
+      "line_count": 158,
+      "loc": 138,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ReviewStage"
+      ],
+      "functions": [
+        "_engineering_review",
+        "_hidden_review",
+        "_reference_review",
+        "review_question",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.review"
+    },
+    {
+      "rel_path": "src/engineering/stages/stress_tests.py",
+      "suffix": ".py",
+      "size_bytes": 4693,
+      "line_count": 127,
+      "loc": 101,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "StressTestStage"
+      ],
+      "functions": [
+        "_is_lca",
+        "_is_nqueen",
+        "_is_twosum",
+        "_random_input",
+        "run",
+        "stress_test_reference"
+      ],
+      "module_name": "src.engineering.stages.stress_tests"
+    },
+    {
+      "rel_path": "src/engineering/stages/tests.py",
+      "suffix": ".py",
+      "size_bytes": 7208,
+      "line_count": 147,
+      "loc": 122,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "TestCaseStage"
+      ],
+      "functions": [
+        "_is_lca",
+        "_is_nqueen",
+        "_is_twosum",
+        "_verify_against_reference",
+        "build_test_cases",
+        "run"
+      ],
+      "module_name": "src.engineering.stages.tests"
+    },
+    {
+      "rel_path": "src/engineering/stages/validation.py",
+      "suffix": ".py",
+      "size_bytes": 1493,
+      "line_count": 39,
+      "loc": 30,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ValidationStage"
+      ],
+      "functions": [
+        "run"
+      ],
+      "module_name": "src.engineering.stages.validation"
+    },
+    {
+      "rel_path": "src/execution/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 633,
+      "line_count": 24,
+      "loc": 21,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.execution"
+    },
+    {
+      "rel_path": "src/execution/compiler.py",
+      "suffix": ".py",
+      "size_bytes": 3055,
+      "line_count": 92,
+      "loc": 72,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "CompilationResult",
+        "SyntaxIssue"
+      ],
+      "functions": [
+        "_compile",
+        "_py_compile_check",
+        "compile_python",
+        "inspect_syntax",
+        "is_executable",
+        "syntax_valid"
+      ],
+      "module_name": "src.execution.compiler"
+    },
+    {
+      "rel_path": "src/execution/coverage.py",
+      "suffix": ".py",
+      "size_bytes": 6018,
+      "line_count": 166,
+      "loc": 137,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "BranchRecord",
+        "CoverageAnalyzer",
+        "CoverageReport"
+      ],
+      "functions": [
+        "_branch_site_lines",
+        "_code_objects",
+        "branch_coverage",
+        "covered",
+        "gate",
+        "measure",
+        "measure_coverage",
+        "statement_coverage",
+        "trace"
+      ],
+      "module_name": "src.execution.coverage"
+    },
+    {
+      "rel_path": "src/generators/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1851,
+      "line_count": 70,
+      "loc": 68,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.generators"
+    },
+    {
+      "rel_path": "src/generators/assessment.py",
+      "suffix": ".py",
+      "size_bytes": 1628,
+      "line_count": 42,
+      "loc": 30,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssessmentGeneratorAgent",
+        "AssessmentJsonBuilder"
+      ],
+      "functions": [
+        "parse",
+        "parse",
+        "run"
+      ],
+      "module_name": "src.generators.assessment"
+    },
+    {
+      "rel_path": "src/generators/base.py",
+      "suffix": ".py",
+      "size_bytes": 4486,
+      "line_count": 129,
+      "loc": 105,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AgentContext",
+        "GenerationAgent",
+        "GenerationError"
+      ],
+      "functions": [
+        "__init__",
+        "__init__",
+        "_provider_model",
+        "extract_json",
+        "parse",
+        "run",
+        "token_usage_from_response"
+      ],
+      "module_name": "src.generators.base"
+    },
+    {
+      "rel_path": "src/generators/contracts.py",
+      "suffix": ".py",
+      "size_bytes": 4100,
+      "line_count": 128,
+      "loc": 95,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssessmentBlueprint",
+        "AssessmentPackage",
+        "ExampleCase",
+        "IntentObject",
+        "IntentValidation",
+        "QuestionPlan",
+        "QuestionSpec",
+        "StarterCodeSpec",
+        "TestCaseSpec"
+      ],
+      "functions": [],
+      "module_name": "src.generators.contracts"
+    },
+    {
+      "rel_path": "src/generators/intent.py",
+      "suffix": ".py",
+      "size_bytes": 1533,
+      "line_count": 41,
+      "loc": 27,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "IntentAnalyzerAgent",
+        "IntentNormalizerAgent",
+        "IntentValidatorAgent"
+      ],
+      "functions": [
+        "parse",
+        "parse",
+        "parse"
+      ],
+      "module_name": "src.generators.intent"
+    },
+    {
+      "rel_path": "src/generators/metadata.py",
+      "suffix": ".py",
+      "size_bytes": 467,
+      "line_count": 15,
+      "loc": 9,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "MetadataGeneratorAgent"
+      ],
+      "functions": [
+        "parse"
+      ],
+      "module_name": "src.generators.metadata"
+    },
+    {
+      "rel_path": "src/generators/planner.py",
+      "suffix": ".py",
+      "size_bytes": 1414,
+      "line_count": 44,
+      "loc": 26,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "AssessmentPlannerAgent",
+        "DifficultyPlannerAgent",
+        "MarksAllocatorAgent",
+        "TopicDistributorAgent"
+      ],
+      "functions": [
+        "parse",
+        "parse",
+        "parse",
+        "parse"
+      ],
+      "module_name": "src.generators.planner"
+    },
+    {
+      "rel_path": "src/generators/problem_coder.py",
+      "suffix": ".py",
+      "size_bytes": 1133,
+      "line_count": 31,
+      "loc": 22,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "ProblemCoderAgent"
+      ],
+      "functions": [
+        "parse",
+        "reference_code"
+      ],
+      "module_name": "src.generators.problem_coder"
+    },
+    {
+      "rel_path": "src/generators/questions.py",
+      "suffix": ".py",
+      "size_bytes": 1453,
+      "line_count": 44,
+      "loc": 26,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "HiddenTestGeneratorAgent",
+        "QuestionGeneratorAgent",
+        "StarterCodeGeneratorAgent",
+        "TestCaseGeneratorAgent"
+      ],
+      "functions": [
+        "parse",
+        "parse",
+        "parse",
+        "parse"
+      ],
+      "module_name": "src.generators.questions"
+    },
+    {
+      "rel_path": "src/generators/reference.py",
+      "suffix": ".py",
+      "size_bytes": 1056,
+      "line_count": 31,
+      "loc": 22,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "ReferenceSolutionGeneratorAgent"
+      ],
+      "functions": [
+        "candidate_code",
+        "parse"
+      ],
+      "module_name": "src.generators.reference"
+    },
+    {
+      "rel_path": "src/generators/research.py",
+      "suffix": ".py",
+      "size_bytes": 2522,
+      "line_count": 62,
+      "loc": 52,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ProblemResearcherAgent"
+      ],
+      "functions": [
+        "from_request",
+        "parse",
+        "profile"
+      ],
+      "module_name": "src.generators.research"
+    },
+    {
+      "rel_path": "src/generators/review.py",
+      "suffix": ".py",
+      "size_bytes": 4659,
+      "line_count": 123,
+      "loc": 100,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "EngineeringReviewAgent",
+        "HiddenTestReviewAgent",
+        "ReferenceSolutionReviewAgent",
+        "_ReviewVerdict"
+      ],
+      "functions": [
+        "deterministic",
+        "deterministic",
+        "deterministic",
+        "parse",
+        "parse",
+        "parse"
+      ],
+      "module_name": "src.generators.review"
+    },
+    {
+      "rel_path": "src/knowledge/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 882,
+      "line_count": 28,
+      "loc": 25,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.knowledge"
+    },
+    {
+      "rel_path": "src/knowledge/base.py",
+      "suffix": ".py",
+      "size_bytes": 3596,
+      "line_count": 84,
+      "loc": 67,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "EducationalKnowledgeProfile",
+        "KnowledgeAdapter"
+      ],
+      "functions": [
+        "resolve",
+        "search"
+      ],
+      "module_name": "src.knowledge.base"
+    },
+    {
+      "rel_path": "src/knowledge/concepts.py",
+      "suffix": ".py",
+      "size_bytes": 7460,
+      "line_count": 210,
+      "loc": 191,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_list",
+        "_str",
+        "concept_for",
+        "search_concepts",
+        "slugify"
+      ],
+      "module_name": "src.knowledge.concepts"
+    },
+    {
+      "rel_path": "src/knowledge/gfg/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 49,
+      "line_count": 1,
+      "loc": 1,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.knowledge.gfg"
+    },
+    {
+      "rel_path": "src/knowledge/gfg/adapter.py",
+      "suffix": ".py",
+      "size_bytes": 2485,
+      "line_count": 59,
+      "loc": 44,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "GFGAdapter"
+      ],
+      "functions": [
+        "resolve",
+        "search"
+      ],
+      "module_name": "src.knowledge.gfg.adapter"
+    },
+    {
+      "rel_path": "src/knowledge/hackerrank/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 46,
+      "line_count": 1,
+      "loc": 1,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.knowledge.hackerrank"
+    },
+    {
+      "rel_path": "src/knowledge/hackerrank/adapter.py",
+      "suffix": ".py",
+      "size_bytes": 2491,
+      "line_count": 58,
+      "loc": 43,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "HackerRankAdapter"
+      ],
+      "functions": [
+        "resolve",
+        "search"
+      ],
+      "module_name": "src.knowledge.hackerrank.adapter"
+    },
+    {
+      "rel_path": "src/knowledge/leetcode/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 44,
+      "line_count": 1,
+      "loc": 1,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.knowledge.leetcode"
+    },
+    {
+      "rel_path": "src/knowledge/leetcode/adapter.py",
+      "suffix": ".py",
+      "size_bytes": 3878,
+      "line_count": 95,
+      "loc": 78,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "LeetCodeAdapter"
+      ],
+      "functions": [
+        "_profile_from_curated",
+        "_topic_matches",
+        "resolve",
+        "search"
+      ],
+      "module_name": "src.knowledge.leetcode.adapter"
+    },
+    {
+      "rel_path": "src/knowledge/registry.py",
+      "suffix": ".py",
+      "size_bytes": 2615,
+      "line_count": 67,
+      "loc": 52,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "get_adapters",
+        "register_adapter",
+        "resolve_referenced_problem",
+        "search_knowledge"
+      ],
+      "module_name": "src.knowledge.registry"
+    },
+    {
+      "rel_path": "src/main.py",
+      "suffix": ".py",
+      "size_bytes": 334,
+      "line_count": 16,
+      "loc": 9,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [
+        "main"
+      ],
+      "module_name": "src.main"
+    },
+    {
+      "rel_path": "src/models/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 1234,
+      "line_count": 42,
+      "loc": 39,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.models"
+    },
+    {
+      "rel_path": "src/models/assessment.py",
+      "suffix": ".py",
+      "size_bytes": 1561,
+      "line_count": 44,
+      "loc": 36,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "Assessment"
+      ],
+      "functions": [
+        "_validate_passing_score"
+      ],
+      "module_name": "src.models.assessment"
+    },
+    {
+      "rel_path": "src/models/blueprint.py",
+      "suffix": ".py",
+      "size_bytes": 1237,
+      "line_count": 30,
+      "loc": 24,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "AssessmentBlueprint"
+      ],
+      "functions": [],
+      "module_name": "src.models.blueprint"
+    },
+    {
+      "rel_path": "src/models/export.py",
+      "suffix": ".py",
+      "size_bytes": 730,
+      "line_count": 22,
+      "loc": 15,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "ExportJob"
+      ],
+      "functions": [],
+      "module_name": "src.models.export"
+    },
+    {
+      "rel_path": "src/models/learning.py",
+      "suffix": ".py",
+      "size_bytes": 780,
+      "line_count": 25,
+      "loc": 16,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "DifficultyProfile",
+        "LearningOutcome"
+      ],
+      "functions": [],
+      "module_name": "src.models.learning"
+    },
+    {
+      "rel_path": "src/models/organization.py",
+      "suffix": ".py",
+      "size_bytes": 1372,
+      "line_count": 43,
+      "loc": 30,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "Organization",
+        "Topic",
+        "User"
+      ],
+      "functions": [],
+      "module_name": "src.models.organization"
+    },
+    {
+      "rel_path": "src/models/prompt.py",
+      "suffix": ".py",
+      "size_bytes": 1062,
+      "line_count": 34,
+      "loc": 25,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "Prompt",
+        "PromptVersion"
+      ],
+      "functions": [],
+      "module_name": "src.models.prompt"
+    },
+    {
+      "rel_path": "src/models/question.py",
+      "suffix": ".py",
+      "size_bytes": 2161,
+      "line_count": 68,
+      "loc": 53,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "Constraint",
+        "Question",
+        "ReferenceSolution",
+        "StarterCode"
+      ],
+      "functions": [],
+      "module_name": "src.models.question"
+    },
+    {
+      "rel_path": "src/models/review.py",
+      "suffix": ".py",
+      "size_bytes": 517,
+      "line_count": 20,
+      "loc": 13,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "Review"
+      ],
+      "functions": [],
+      "module_name": "src.models.review"
+    },
+    {
+      "rel_path": "src/models/template.py",
+      "suffix": ".py",
+      "size_bytes": 448,
+      "line_count": 17,
+      "loc": 11,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "Template"
+      ],
+      "functions": [],
+      "module_name": "src.models.template"
+    },
+    {
+      "rel_path": "src/models/testcase.py",
+      "suffix": ".py",
+      "size_bytes": 886,
+      "line_count": 29,
+      "loc": 23,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "TestCase"
+      ],
+      "functions": [],
+      "module_name": "src.models.testcase"
+    },
+    {
+      "rel_path": "src/models/validation.py",
+      "suffix": ".py",
+      "size_bytes": 1408,
+      "line_count": 38,
+      "loc": 28,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "ValidationError",
+        "ValidationReport"
+      ],
+      "functions": [],
+      "module_name": "src.models.validation"
+    },
+    {
+      "rel_path": "src/models/workflow.py",
+      "suffix": ".py",
+      "size_bytes": 1642,
+      "line_count": 51,
+      "loc": 38,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AIExecution",
+        "AIWorkflow",
+        "GenerationSession"
+      ],
+      "functions": [],
+      "module_name": "src.models.workflow"
+    },
+    {
+      "rel_path": "src/observability/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 270,
+      "line_count": 17,
+      "loc": 15,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.observability"
+    },
+    {
+      "rel_path": "src/observability/tracer.py",
+      "suffix": ".py",
+      "size_bytes": 5065,
+      "line_count": 158,
+      "loc": 125,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "InMemoryExporter",
+        "Span",
+        "SpanSink",
+        "Trace",
+        "Tracer"
+      ],
+      "functions": [
+        "__init__",
+        "__init__",
+        "__init__",
+        "_now_ms",
+        "add_span",
+        "as_dict",
+        "as_dict",
+        "clear",
+        "duration_ms",
+        "end_span",
+        "export",
+        "export",
+        "finish",
+        "get_trace",
+        "reset",
+        "span",
+        "start_span",
+        "status"
+      ],
+      "module_name": "src.observability.tracer"
+    },
+    {
+      "rel_path": "src/orchestrator/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 682,
+      "line_count": 18,
+      "loc": 11,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.orchestrator"
+    },
+    {
+      "rel_path": "src/originality/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 452,
+      "line_count": 21,
+      "loc": 19,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.originality"
+    },
+    {
+      "rel_path": "src/originality/semantic_similarity.py",
+      "suffix": ".py",
+      "size_bytes": 4980,
+      "line_count": 149,
+      "loc": 112,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "OriginalityChecker",
+        "OriginalityReport",
+        "SimilarityResult"
+      ],
+      "functions": [
+        "_containment",
+        "_jaccard",
+        "_tokens",
+        "as_dict",
+        "check_originality",
+        "compare_texts",
+        "gate",
+        "jaccard_similarity",
+        "max_jaccard",
+        "original",
+        "screen",
+        "tokenize",
+        "verdict"
+      ],
+      "module_name": "src.originality.semantic_similarity"
+    },
+    {
+      "rel_path": "src/prompts/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 705,
+      "line_count": 31,
+      "loc": 29,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.prompts"
+    },
+    {
+      "rel_path": "src/prompts/errors.py",
+      "suffix": ".py",
+      "size_bytes": 399,
+      "line_count": 17,
+      "loc": 9,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "PromptError",
+        "PromptNotFoundError",
+        "PromptParseError",
+        "PromptRenderError"
+      ],
+      "functions": [],
+      "module_name": "src.prompts.errors"
+    },
+    {
+      "rel_path": "src/prompts/loader.py",
+      "suffix": ".py",
+      "size_bytes": 1479,
+      "line_count": 45,
+      "loc": 36,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "load_all",
+        "load_prompt"
+      ],
+      "module_name": "src.prompts.loader"
+    },
+    {
+      "rel_path": "src/prompts/registry.py",
+      "suffix": ".py",
+      "size_bytes": 4890,
+      "line_count": 146,
+      "loc": 120,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "PromptRegistry",
+        "PromptSpec"
+      ],
+      "functions": [
+        "__init__",
+        "_build_spec",
+        "_parse_header",
+        "_read_text",
+        "all",
+        "categories",
+        "discover",
+        "get",
+        "get_by_name",
+        "is_parseable",
+        "list_by_category",
+        "root"
+      ],
+      "module_name": "src.prompts.registry"
+    },
+    {
+      "rel_path": "src/prompts/renderer.py",
+      "suffix": ".py",
+      "size_bytes": 2216,
+      "line_count": 65,
+      "loc": 46,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "PromptRenderer",
+        "RenderedPrompt"
+      ],
+      "functions": [
+        "_replace",
+        "messages",
+        "render",
+        "render_prompt",
+        "render_template"
+      ],
+      "module_name": "src.prompts.renderer"
+    },
+    {
+      "rel_path": "src/providers/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 704,
+      "line_count": 30,
+      "loc": 27,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.providers"
+    },
+    {
+      "rel_path": "src/providers/anthropic.py",
+      "suffix": ".py",
+      "size_bytes": 2302,
+      "line_count": 57,
+      "loc": 47,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AnthropicProvider"
+      ],
+      "functions": [
+        "__init__",
+        "generate"
+      ],
+      "module_name": "src.providers.anthropic"
+    },
+    {
+      "rel_path": "src/providers/base.py",
+      "suffix": ".py",
+      "size_bytes": 2410,
+      "line_count": 75,
+      "loc": 51,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AIProvider",
+        "LLMError",
+        "LLMMessage",
+        "LLMRequest",
+        "LLMResponse"
+      ],
+      "functions": [
+        "embed",
+        "generate",
+        "health",
+        "stream",
+        "validate"
+      ],
+      "module_name": "src.providers.base"
+    },
+    {
+      "rel_path": "src/providers/deepseek.py",
+      "suffix": ".py",
+      "size_bytes": 670,
+      "line_count": 23,
+      "loc": 17,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "DeepSeekProvider"
+      ],
+      "functions": [
+        "__init__"
+      ],
+      "module_name": "src.providers.deepseek"
+    },
+    {
+      "rel_path": "src/providers/factory.py",
+      "suffix": ".py",
+      "size_bytes": 3082,
+      "line_count": 72,
+      "loc": 54,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "create_provider"
+      ],
+      "module_name": "src.providers.factory"
+    },
+    {
+      "rel_path": "src/providers/gemini.py",
+      "suffix": ".py",
+      "size_bytes": 2360,
+      "line_count": 62,
+      "loc": 51,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "GeminiProvider"
+      ],
+      "functions": [
+        "__init__",
+        "generate"
+      ],
+      "module_name": "src.providers.gemini"
+    },
+    {
+      "rel_path": "src/providers/google.py",
+      "suffix": ".py",
+      "size_bytes": 292,
+      "line_count": 12,
+      "loc": 7,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "GoogleProvider"
+      ],
+      "functions": [],
+      "module_name": "src.providers.google"
+    },
+    {
+      "rel_path": "src/providers/mock.py",
+      "suffix": ".py",
+      "size_bytes": 17637,
+      "line_count": 380,
+      "loc": 338,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "MockProvider"
+      ],
+      "functions": [
+        "__init__",
+        "_coder_response",
+        "_parse_assignments",
+        "_render",
+        "_research_profile",
+        "generate",
+        "health"
+      ],
+      "module_name": "src.providers.mock"
+    },
+    {
+      "rel_path": "src/providers/openai.py",
+      "suffix": ".py",
+      "size_bytes": 2503,
+      "line_count": 67,
+      "loc": 57,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "OpenAIProvider"
+      ],
+      "functions": [
+        "__init__",
+        "generate"
+      ],
+      "module_name": "src.providers.openai"
+    },
+    {
+      "rel_path": "src/providers/openrouter.py",
+      "suffix": ".py",
+      "size_bytes": 693,
+      "line_count": 23,
+      "loc": 17,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [
+        "OpenRouterProvider"
+      ],
+      "functions": [
+        "__init__"
+      ],
+      "module_name": "src.providers.openrouter"
+    },
+    {
+      "rel_path": "src/research/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 260,
+      "line_count": 6,
+      "loc": 4,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.research"
+    },
+    {
+      "rel_path": "src/research/assessment_planner.py",
+      "suffix": ".py",
+      "size_bytes": 5039,
+      "line_count": 127,
+      "loc": 111,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssessmentPlanner"
+      ],
+      "functions": [
+        "_difficulty",
+        "_expected_complexity",
+        "_marks_budget",
+        "_passing_score",
+        "_rotate_difficulty",
+        "plan"
+      ],
+      "module_name": "src.research.assessment_planner"
+    },
+    {
+      "rel_path": "src/research/knowledge_builder.py",
+      "suffix": ".py",
+      "size_bytes": 3431,
+      "line_count": 88,
+      "loc": 72,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "KnowledgeBuilder"
+      ],
+      "functions": [
+        "build",
+        "verify"
+      ],
+      "module_name": "src.research.knowledge_builder"
+    },
+    {
+      "rel_path": "src/reviewers/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 2078,
+      "line_count": 63,
+      "loc": 39,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "AssessmentReviewerAgent",
+        "QuestionReviewerAgent",
+        "ReviewVerdict",
+        "StarterCodeReviewerAgent",
+        "TestcaseReviewerAgent"
+      ],
+      "functions": [
+        "parse",
+        "parse",
+        "parse",
+        "parse",
+        "passed",
+        "score",
+        "status"
+      ],
+      "module_name": "src.reviewers"
+    },
+    {
+      "rel_path": "src/storage/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 319,
+      "line_count": 17,
+      "loc": 15,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.storage"
+    },
+    {
+      "rel_path": "src/storage/sessions.py",
+      "suffix": ".py",
+      "size_bytes": 5101,
+      "line_count": 153,
+      "loc": 118,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "InMemoryBackend",
+        "SessionRecord",
+        "SessionRepository",
+        "StorageBackend"
+      ],
+      "functions": [
+        "__init__",
+        "__init__",
+        "__len__",
+        "_now",
+        "delete",
+        "delete",
+        "delete",
+        "get",
+        "get",
+        "get",
+        "key",
+        "keys",
+        "keys",
+        "list",
+        "load",
+        "save",
+        "save",
+        "save_session",
+        "set",
+        "set"
+      ],
+      "module_name": "src.storage.sessions"
+    },
+    {
+      "rel_path": "src/validators/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 958,
+      "line_count": 38,
+      "loc": 35,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.validators"
+    },
+    {
+      "rel_path": "src/validators/assessment.py",
+      "suffix": ".py",
+      "size_bytes": 4551,
+      "line_count": 133,
+      "loc": 107,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ValidationOutcome"
+      ],
+      "functions": [
+        "_score_categories",
+        "approved",
+        "as_dict",
+        "validate_assessment"
+      ],
+      "module_name": "src.validators.assessment"
+    },
+    {
+      "rel_path": "src/validators/consistency.py",
+      "suffix": ".py",
+      "size_bytes": 3154,
+      "line_count": 96,
+      "loc": 75,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "ConsistencyIssue",
+        "ConsistencyResult"
+      ],
+      "functions": [
+        "__init__",
+        "__init__",
+        "_norm",
+        "as_dict",
+        "as_dicts",
+        "passed",
+        "validate_consistency"
+      ],
+      "module_name": "src.validators.consistency"
+    },
+    {
+      "rel_path": "src/validators/difficulty_validator.py",
+      "suffix": ".py",
+      "size_bytes": 7324,
+      "line_count": 212,
+      "loc": 172,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "DifficultyIssue",
+        "DifficultyValidation",
+        "DifficultyValidator"
+      ],
+      "functions": [
+        "_band_score",
+        "_extract_complexity",
+        "_normalize",
+        "_suggest_for",
+        "as_dict",
+        "needs_adjustment",
+        "valid",
+        "validate",
+        "validate_difficulty",
+        "validate_package"
+      ],
+      "module_name": "src.validators.difficulty_validator"
+    },
+    {
+      "rel_path": "src/validators/executor.py",
+      "suffix": ".py",
+      "size_bytes": 5623,
+      "line_count": 162,
+      "loc": 139,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "CodeExecutionSummary",
+        "TestExecutionCaseResult"
+      ],
+      "functions": [
+        "evaluate_python_code"
+      ],
+      "module_name": "src.validators.executor"
+    },
+    {
+      "rel_path": "src/validators/schema.py",
+      "suffix": ".py",
+      "size_bytes": 3345,
+      "line_count": 107,
+      "loc": 82,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "SchemaResult"
+      ],
+      "functions": [
+        "__bool__",
+        "__init__",
+        "_contains_placeholder",
+        "_placeholders",
+        "validate_schema"
+      ],
+      "module_name": "src.validators.schema"
+    },
+    {
+      "rel_path": "src/validators/v2.py",
+      "suffix": ".py",
+      "size_bytes": 5762,
+      "line_count": 170,
+      "loc": 142,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "EngineeringValidationOutcome"
+      ],
+      "functions": [
+        "_score_hidden_tests",
+        "_score_references",
+        "_score_stress_reports",
+        "approved",
+        "as_dict",
+        "validate_engineering_package"
+      ],
+      "module_name": "src.validators.v2"
+    },
+    {
+      "rel_path": "src/vector/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 335,
+      "line_count": 19,
+      "loc": 17,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "src.vector"
+    },
+    {
+      "rel_path": "src/vector/store.py",
+      "suffix": ".py",
+      "size_bytes": 6249,
+      "line_count": 188,
+      "loc": 151,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "RetrievalHit",
+        "VectorBackend",
+        "VectorRecord",
+        "VectorStore"
+      ],
+      "functions": [
+        "__init__",
+        "__len__",
+        "_hash_bucket",
+        "_tokens",
+        "add",
+        "cosine_similarity",
+        "delete",
+        "delete",
+        "embed_text",
+        "from_json",
+        "get",
+        "search",
+        "search",
+        "search_text",
+        "to_json",
+        "upsert",
+        "upsert"
+      ],
+      "module_name": "src.vector.store"
+    },
+    {
+      "rel_path": "tests/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "line_count": 0,
+      "loc": 0,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "tests"
+    },
+    {
+      "rel_path": "tests/fixtures/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "line_count": 0,
+      "loc": 0,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "tests.fixtures"
+    },
+    {
+      "rel_path": "tests/fixtures/assessment.py",
+      "suffix": ".py",
+      "size_bytes": 1796,
+      "line_count": 52,
+      "loc": 48,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "sample_assessment"
+      ],
+      "module_name": "tests.fixtures.assessment"
+    },
+    {
+      "rel_path": "tests/unit/__init__.py",
+      "suffix": ".py",
+      "size_bytes": 0,
+      "line_count": 0,
+      "loc": 0,
+      "is_py": true,
+      "is_package_marker": true,
+      "is_stub": true,
+      "classes": [],
+      "functions": [],
+      "module_name": "tests.unit"
+    },
+    {
+      "rel_path": "tests/unit/test_acquisition_engine.py",
+      "suffix": ".py",
+      "size_bytes": 3709,
+      "line_count": 103,
+      "loc": 72,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_engine",
+        "test_default_mode_is_hybrid",
+        "test_explicit_mode_overrides_keywords",
+        "test_hybrid_mode_combines_insights_with_originality",
+        "test_original_keyword_selects_original",
+        "test_original_mode_has_no_references",
+        "test_pipeline_attaches_acquisition_records",
+        "test_repository_search_returns_matches",
+        "test_search_keyword_selects_search",
+        "test_search_mode_extracts_insights",
+        "test_search_mode_never_copies_statements",
+        "test_unknown_topic_falls_back_to_algorithms"
+      ],
+      "module_name": "tests.unit.test_acquisition_engine"
+    },
+    {
+      "rel_path": "tests/unit/test_api.py",
+      "suffix": ".py",
+      "size_bytes": 6423,
+      "line_count": 205,
+      "loc": 172,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_client",
+        "test_execute_endpoint_rejects_non_python",
+        "test_execute_endpoint_reports_wrong_answer_honestly",
+        "test_execute_endpoint_runs_real_code",
+        "test_generate_assessment_endpoint",
+        "test_generate_assessment_v2_accepts_stage_map",
+        "test_generate_assessment_v2_endpoint",
+        "test_generate_assessment_v2_graph_orchestrator",
+        "test_health_endpoint",
+        "test_pipeline_status_endpoint",
+        "test_review_endpoint",
+        "test_validate_endpoint_approves_valid",
+        "test_validate_endpoint_rejects_invalid",
+        "test_validate_returns_error_envelope",
+        "test_validate_v2_endpoint"
+      ],
+      "module_name": "tests.unit.test_api"
+    },
+    {
+      "rel_path": "tests/unit/test_boilerplate.py",
+      "suffix": ".py",
+      "size_bytes": 1757,
+      "line_count": 54,
+      "loc": 38,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_code_for",
+        "test_cpp_nqueens_starter_does_not_contain_solution",
+        "test_java_nqueens_starter_does_not_contain_solution",
+        "test_nqueens_starter_code_compiles_as_python",
+        "test_nqueens_starter_preserves_driver_harness",
+        "test_python_nqueens_starter_does_not_contain_solution"
+      ],
+      "module_name": "tests.unit.test_boilerplate"
+    },
+    {
+      "rel_path": "tests/unit/test_core_base.py",
+      "suffix": ".py",
+      "size_bytes": 796,
+      "line_count": 31,
+      "loc": 21,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": true,
+      "classes": [],
+      "functions": [
+        "test_base_entity_global_fields",
+        "test_base_entity_serialization",
+        "test_token_usage_counts",
+        "test_utcnow_returns_datetime"
+      ],
+      "module_name": "tests.unit.test_core_base"
+    },
+    {
+      "rel_path": "tests/unit/test_gates.py",
+      "suffix": ".py",
+      "size_bytes": 5340,
+      "line_count": 155,
+      "loc": 128,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_context",
+        "_pipeline_deps",
+        "test_assembly_requires_review",
+        "test_boilerplate_requires_reference_solution",
+        "test_full_pipeline_reaches_95_with_ordered_stages",
+        "test_questions_require_finalized_algorithm",
+        "test_reference_stage_rejects_unverified_reference",
+        "test_reference_stage_verifies_nqueens",
+        "test_reference_stage_verifies_sum",
+        "test_stages_own_distinct_artifacts",
+        "test_test_cases_require_verified_reference"
+      ],
+      "module_name": "tests.unit.test_gates"
+    },
+    {
+      "rel_path": "tests/unit/test_generators.py",
+      "suffix": ".py",
+      "size_bytes": 2189,
+      "line_count": 71,
+      "loc": 51,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "ctx",
+        "provider_llm_request",
+        "registry",
+        "test_agents_configured_prompt_ids",
+        "test_intent_analyzer_with_mock",
+        "test_intent_extract_json_handles_fences",
+        "test_intent_extract_json_invalid",
+        "test_mock_provider_returns_json_content"
+      ],
+      "module_name": "tests.unit.test_generators"
+    },
+    {
+      "rel_path": "tests/unit/test_graph_pipeline.py",
+      "suffix": ".py",
+      "size_bytes": 3932,
+      "line_count": 109,
+      "loc": 86,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_registry",
+        "_router",
+        "graph_pipeline",
+        "test_graph_gate_failure_reports_clean_error",
+        "test_graph_matches_sequential_pipeline",
+        "test_graph_produces_engineering_package",
+        "test_graph_retries_and_resumes",
+        "test_graph_runs_all_stages"
+      ],
+      "module_name": "tests.unit.test_graph_pipeline"
+    },
+    {
+      "rel_path": "tests/unit/test_hidden_stress_tests.py",
+      "suffix": ".py",
+      "size_bytes": 3256,
+      "line_count": 95,
+      "loc": 70,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_sum_question",
+        "test_hidden_tests_are_hiddenspec_instances",
+        "test_hidden_tests_cover_category_matrix",
+        "test_hidden_tests_expected_outputs_are_reference_verified",
+        "test_hidden_tests_max_input_matches_100000",
+        "test_reference_expected_output_is_deterministic",
+        "test_run_code_output_captures_stdout",
+        "test_run_code_output_raises_on_crash",
+        "test_stress_report_detects_failing_reference",
+        "test_stress_report_is_deterministic_with_seed",
+        "test_stress_report_passes_on_healthy_reference"
+      ],
+      "module_name": "tests.unit.test_hidden_stress_tests"
+    },
+    {
+      "rel_path": "tests/unit/test_knowledge_adapters.py",
+      "suffix": ".py",
+      "size_bytes": 3114,
+      "line_count": 83,
+      "loc": 59,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "test_default_adapters_are_registered",
+        "test_hackerrank_and_gfg_adapters_are_honest_empty",
+        "test_leetcode_adapter_never_fabricates_unknown_problems",
+        "test_leetcode_adapter_resolves_curated_problem",
+        "test_resolve_referenced_problem_via_registry",
+        "test_search_knowledge_adds_curated_platform_result",
+        "test_search_knowledge_keeps_concept_first_and_honest",
+        "test_search_repositories_provenance_contract"
+      ],
+      "module_name": "tests.unit.test_knowledge_adapters"
+    },
+    {
+      "rel_path": "tests/unit/test_knowledge_builder.py",
+      "suffix": ".py",
+      "size_bytes": 2842,
+      "line_count": 79,
+      "loc": 58,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "test_build_referenced_problem_is_verified",
+        "test_build_referenced_problem_retains_no_statement_wording",
+        "test_build_unknown_request_degrades_to_concept",
+        "test_build_unknown_topic_falls_back_to_concept_unverified",
+        "test_verify_executes_and_rejects_wrong_reference",
+        "test_verify_never_passes_with_empty_examples",
+        "test_verify_never_passes_with_empty_reference"
+      ],
+      "module_name": "tests.unit.test_knowledge_builder"
+    },
+    {
+      "rel_path": "tests/unit/test_lc236.py",
+      "suffix": ".py",
+      "size_bytes": 3871,
+      "line_count": 114,
+      "loc": 88,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_run",
+        "test_lca_reference_passes_real_examples",
+        "test_lookup_problem_does_not_guess_unknown_problems",
+        "test_lookup_problem_resolves_lc236",
+        "test_pipeline_lc236_package_executes_sample_cases",
+        "test_pipeline_produces_faithful_lc236_assessment",
+        "test_pipeline_three_question_request_still_generates_three"
+      ],
+      "module_name": "tests.unit.test_lc236"
+    },
+    {
+      "rel_path": "tests/unit/test_models.py",
+      "suffix": ".py",
+      "size_bytes": 2599,
+      "line_count": 93,
+      "loc": 72,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "test_assessment_creation",
+        "test_assessment_rejects_invalid_duration",
+        "test_assessment_rejects_passing_score_above_100",
+        "test_assessment_requires_title",
+        "test_assessment_with_questions",
+        "test_blueprint_defaults",
+        "test_organization_and_user",
+        "test_question_contains_starter_code",
+        "test_testcase_fields"
+      ],
+      "module_name": "tests.unit.test_models"
+    },
+    {
+      "rel_path": "tests/unit/test_pipeline.py",
+      "suffix": ".py",
+      "size_bytes": 1861,
+      "line_count": 54,
+      "loc": 36,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_pipeline",
+        "test_pipeline_achieves_high_quality_score",
+        "test_pipeline_assemble_fallback_title",
+        "test_pipeline_builds_package_and_validation",
+        "test_pipeline_generates_requested_question_count",
+        "test_pipeline_result_serialization",
+        "test_pipeline_returns_result"
+      ],
+      "module_name": "tests.unit.test_pipeline"
+    },
+    {
+      "rel_path": "tests/unit/test_prompt_engine.py",
+      "suffix": ".py",
+      "size_bytes": 2358,
+      "line_count": 77,
+      "loc": 54,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "registry",
+        "test_load_prompt_returns_model",
+        "test_registry_discovers_prompts",
+        "test_registry_get_by_id",
+        "test_registry_get_by_name",
+        "test_registry_unknown_id_raises",
+        "test_render_prompt_builds_messages",
+        "test_render_template_json_values",
+        "test_render_template_missing_variable",
+        "test_render_template_substitutes"
+      ],
+      "module_name": "tests.unit.test_prompt_engine"
+    },
+    {
+      "rel_path": "tests/unit/test_providers.py",
+      "suffix": ".py",
+      "size_bytes": 2965,
+      "line_count": 98,
+      "loc": 71,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "llm_request",
+        "test_configured_real_provider_requires_key",
+        "test_create_provider_default_resolves_from_settings",
+        "test_create_provider_explicit_mock",
+        "test_create_provider_gemini_rejects_non_gemini_model",
+        "test_create_provider_unsupported_raises",
+        "test_mock_provider_generate",
+        "test_mock_provider_health",
+        "test_mock_provider_validates",
+        "test_provider_classes_declared"
+      ],
+      "module_name": "tests.unit.test_providers"
+    },
+    {
+      "rel_path": "tests/unit/test_reference.py",
+      "suffix": ".py",
+      "size_bytes": 2992,
+      "line_count": 84,
+      "loc": 61,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_unknown_question",
+        "test_reference_for_unknown_problem_is_not_silently_sum",
+        "test_reference_stage_does_not_mark_unknown_problem_verified",
+        "test_reference_stage_verifies_against_examples",
+        "test_verify_reference_never_passes_with_zero_cases"
+      ],
+      "module_name": "tests.unit.test_reference"
+    },
+    {
+      "rel_path": "tests/unit/test_review_agents.py",
+      "suffix": ".py",
+      "size_bytes": 3892,
+      "line_count": 110,
+      "loc": 86,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_package",
+        "test_engineering_review_approves_complete_package",
+        "test_engineering_review_flags_missing_hidden_tests",
+        "test_engineering_review_flags_missing_reference",
+        "test_engineering_review_flags_stress_failures",
+        "test_engineering_review_flags_unverified_reference",
+        "test_hidden_review_flags_missing_expected_output",
+        "test_hidden_review_flags_sparse_matrix",
+        "test_hidden_review_reports_category_coverage",
+        "test_reference_review_approves_verified_solution",
+        "test_reference_review_flags_empty_solution"
+      ],
+      "module_name": "tests.unit.test_review_agents"
+    },
+    {
+      "rel_path": "tests/unit/test_router.py",
+      "suffix": ".py",
+      "size_bytes": 3421,
+      "line_count": 110,
+      "loc": 89,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [
+        "_RecordingProvider"
+      ],
+      "functions": [
+        "__init__",
+        "generate",
+        "test_default_provider_is_used_for_unmapped_stages",
+        "test_describe_maps_stage_to_provider",
+        "test_pipeline_stage_map_wires_traceability",
+        "test_record_appends_trace",
+        "test_resolve_is_cached",
+        "test_stage_map_routes_by_name",
+        "test_stage_map_string_provider_creates_instance",
+        "test_unknown_real_provider_degrades_to_mock"
+      ],
+      "module_name": "tests.unit.test_router"
+    },
+    {
+      "rel_path": "tests/unit/test_supporting_services.py",
+      "suffix": ".py",
+      "size_bytes": 8298,
+      "line_count": 252,
+      "loc": 197,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "factory",
+        "test_cache_get_or_set_and_incr",
+        "test_cache_get_set_delete",
+        "test_cache_max_entries_evicts_oldest",
+        "test_cache_ttl_expiry",
+        "test_cosine_similarity",
+        "test_difficulty_flags_exponential_as_hard",
+        "test_difficulty_flags_linear_as_easy_for_hard",
+        "test_difficulty_medium_stays_medium",
+        "test_difficulty_normalizes_unknown_declared",
+        "test_difficulty_valid_linear_for_easy",
+        "test_difficulty_validator_gate_over_questions",
+        "test_jaccard_similarity_public_api",
+        "test_observability_error_span",
+        "test_observability_tracer_spans",
+        "test_originality_checker_gate",
+        "test_similarity_detects_verbatim_copy",
+        "test_similarity_original_texts",
+        "test_storage_json_snapshot_roundtrip",
+        "test_storage_session_delete_and_list",
+        "test_storage_session_save_and_load",
+        "test_vector_embedding_deterministic_and_normalized",
+        "test_vector_store_retrieval_ranks_relevant_first",
+        "test_vector_store_upsert_delete_and_json_roundtrip"
+      ],
+      "module_name": "tests.unit.test_supporting_services"
+    },
+    {
+      "rel_path": "tests/unit/test_v2_validation.py",
+      "suffix": ".py",
+      "size_bytes": 5249,
+      "line_count": 141,
+      "loc": 119,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "_base_package",
+        "test_empty_package_is_rejected",
+        "test_missing_hidden_tests_lowers_hidden_score",
+        "test_missing_reference_solution_is_critical",
+        "test_pipeline_emits_engineering_package",
+        "test_pipeline_review_agents_approve_package",
+        "test_stress_failures_are_critical",
+        "test_unverified_reference_is_critical",
+        "test_v2_score_combines_categories",
+        "test_valid_engineering_package_is_approved"
+      ],
+      "module_name": "tests.unit.test_v2_validation"
+    },
+    {
+      "rel_path": "tests/unit/test_validators.py",
+      "suffix": ".py",
+      "size_bytes": 3326,
+      "line_count": 106,
+      "loc": 78,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "test_assessment_approved",
+        "test_assessment_missing_starter_code_rejected",
+        "test_assessment_rejected_on_missing_questions",
+        "test_assessment_score_is_honest_average_no_phantom_category",
+        "test_consistency_duplicate_question",
+        "test_consistency_empty_assessment",
+        "test_executor_evaluates_python_code",
+        "test_schema_missing_question_field",
+        "test_schema_missing_root_field",
+        "test_schema_rejects_bad_duration",
+        "test_schema_valid_assessment"
+      ],
+      "module_name": "tests.unit.test_validators"
+    },
+    {
+      "rel_path": "verify_pdf_assessment.py",
+      "suffix": ".py",
+      "size_bytes": 22398,
+      "line_count": 494,
+      "loc": 467,
+      "is_py": true,
+      "is_package_marker": false,
+      "is_stub": false,
+      "classes": [],
+      "functions": [
+        "run_full_verification"
+      ],
+      "module_name": "verify_pdf_assessment"
+    }
+  ],
+  "modules": [
+    {
+      "name": "evaluate_live_pipeline",
+      "path": "evaluate_live_pipeline.py",
+      "imports": [
+        "src.orchestrator",
+        "src.prompts",
+        "src.providers",
+        "src.validators"
+      ]
+    },
+    {
+      "name": "verify_pdf_assessment",
+      "path": "verify_pdf_assessment.py",
+      "imports": [
+        "src.validators"
+      ]
+    },
+    {
+      "name": "agents",
+      "path": "agents/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "agents.repository_intelligence.analyzer",
+      "path": "agents/repository_intelligence/analyzer.py",
+      "imports": []
+    },
+    {
+      "name": "agents.repository_intelligence.cli",
+      "path": "agents/repository_intelligence/cli.py",
+      "imports": [
+        "agents.repository_intelligence.analyzer",
+        "agents.repository_intelligence.manifest",
+        "agents.repository_intelligence.planner",
+        "agents.repository_intelligence.scanner"
+      ]
+    },
+    {
+      "name": "agents.repository_intelligence.manifest",
+      "path": "agents/repository_intelligence/manifest.py",
+      "imports": []
+    },
+    {
+      "name": "agents.repository_intelligence.planner",
+      "path": "agents/repository_intelligence/planner.py",
+      "imports": [
+        "agents.repository_intelligence.manifest"
+      ]
+    },
+    {
+      "name": "agents.repository_intelligence.scanner",
+      "path": "agents/repository_intelligence/scanner.py",
+      "imports": []
+    },
+    {
+      "name": "agents.repository_intelligence",
+      "path": "agents/repository_intelligence/__init__.py",
+      "imports": [
+        "agents.repository_intelligence.analyzer",
+        "agents.repository_intelligence.manifest",
+        "agents.repository_intelligence.planner",
+        "agents.repository_intelligence.scanner"
+      ]
+    },
+    {
+      "name": "agents.repository_intelligence.__main__",
+      "path": "agents/repository_intelligence/__main__.py",
+      "imports": [
+        "agents.repository_intelligence.cli"
+      ]
+    },
+    {
+      "name": "scripts.check_providers",
+      "path": "scripts/check_providers.py",
+      "imports": [
+        "src.config",
+        "src.providers.base",
+        "src.providers.factory"
+      ]
+    },
+    {
+      "name": "src.config",
+      "path": "src/config.py",
+      "imports": []
+    },
+    {
+      "name": "src.main",
+      "path": "src/main.py",
+      "imports": [
+        "src.config"
+      ]
+    },
+    {
+      "name": "src",
+      "path": "src/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "src.api.app",
+      "path": "src/api/app.py",
+      "imports": [
+        "src.api.envelope",
+        "src.api.router",
+        "src.config",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.api.envelope",
+      "path": "src/api/envelope.py",
+      "imports": []
+    },
+    {
+      "name": "src.api.router",
+      "path": "src/api/router.py",
+      "imports": [
+        "src.api.envelope",
+        "src.config",
+        "src.engineering",
+        "src.engineering.contracts",
+        "src.engineering.graph_pipeline",
+        "src.engineering.stages.review",
+        "src.orchestrator",
+        "src.providers",
+        "src.validators",
+        "src.validators.executor",
+        "src.validators.v2"
+      ]
+    },
+    {
+      "name": "src.api",
+      "path": "src/api/__init__.py",
+      "imports": [
+        "src.api.app",
+        "src.api.envelope"
+      ]
+    },
+    {
+      "name": "src.authoring.assessment_json_builder",
+      "path": "src/authoring/assessment_json_builder.py",
+      "imports": [
+        "src.validators"
+      ]
+    },
+    {
+      "name": "src.authoring.constraint_generator",
+      "path": "src/authoring/constraint_generator.py",
+      "imports": [
+        "src.knowledge.concepts"
+      ]
+    },
+    {
+      "name": "src.authoring.example_generator",
+      "path": "src/authoring/example_generator.py",
+      "imports": [
+        "src.engineering.stages.reference"
+      ]
+    },
+    {
+      "name": "src.authoring.explanation_generator",
+      "path": "src/authoring/explanation_generator.py",
+      "imports": []
+    },
+    {
+      "name": "src.authoring.story_generator",
+      "path": "src/authoring/story_generator.py",
+      "imports": []
+    },
+    {
+      "name": "src.authoring",
+      "path": "src/authoring/__init__.py",
+      "imports": [
+        "src.authoring.assessment_json_builder",
+        "src.authoring.constraint_generator",
+        "src.authoring.example_generator",
+        "src.authoring.explanation_generator",
+        "src.authoring.story_generator"
+      ]
+    },
+    {
+      "name": "src.cache.cache",
+      "path": "src/cache/cache.py",
+      "imports": []
+    },
+    {
+      "name": "src.cache",
+      "path": "src/cache/__init__.py",
+      "imports": [
+        "src.cache.cache"
+      ]
+    },
+    {
+      "name": "src.core.base",
+      "path": "src/core/base.py",
+      "imports": []
+    },
+    {
+      "name": "src.core.constants",
+      "path": "src/core/constants.py",
+      "imports": []
+    },
+    {
+      "name": "src.core",
+      "path": "src/core/__init__.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.engineering.contracts",
+      "path": "src/engineering/contracts.py",
+      "imports": []
+    },
+    {
+      "name": "src.engineering.execution",
+      "path": "src/engineering/execution.py",
+      "imports": [
+        "src.validators.executor"
+      ]
+    },
+    {
+      "name": "src.engineering.gates",
+      "path": "src/engineering/gates.py",
+      "imports": [
+        "src.engineering.stages.base"
+      ]
+    },
+    {
+      "name": "src.engineering.graph_pipeline",
+      "path": "src/engineering/graph_pipeline.py",
+      "imports": [
+        "src.config",
+        "src.engineering.contracts",
+        "src.engineering.gates",
+        "src.engineering.pipeline",
+        "src.engineering.router",
+        "src.engineering.stages",
+        "src.generators.base",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.engineering.pipeline",
+      "path": "src/engineering/pipeline.py",
+      "imports": [
+        "src.config",
+        "src.engineering.contracts",
+        "src.engineering.gates",
+        "src.engineering.router",
+        "src.engineering.stages",
+        "src.generators.base",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.engineering.problems",
+      "path": "src/engineering/problems.py",
+      "imports": []
+    },
+    {
+      "name": "src.engineering.router",
+      "path": "src/engineering/router.py",
+      "imports": [
+        "src.config",
+        "src.core.constants",
+        "src.engineering.contracts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.engineering",
+      "path": "src/engineering/__init__.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.pipeline",
+        "src.engineering.router"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.acquisition",
+      "path": "src/engineering/stages/acquisition.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.stages.acquire.engine",
+        "src.engineering.stages.base",
+        "src.engineering.stages.plan",
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.algorithm",
+      "path": "src/engineering/stages/algorithm.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.plan",
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.assembly",
+      "path": "src/engineering/stages/assembly.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.generators"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.base",
+      "path": "src/engineering/stages/base.py",
+      "imports": [
+        "src.config",
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.boilerplate",
+      "path": "src/engineering/stages/boilerplate.py",
+      "imports": [
+        "src.engineering.stages.base"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.extractors",
+      "path": "src/engineering/stages/extractors.py",
+      "imports": []
+    },
+    {
+      "name": "src.engineering.stages.hidden_tests",
+      "path": "src/engineering/stages/hidden_tests.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.execution",
+        "src.engineering.stages.base"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.intent",
+      "path": "src/engineering/stages/intent.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.extractors",
+        "src.generators",
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.metadata",
+      "path": "src/engineering/stages/metadata.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.extractors",
+        "src.generators",
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.package",
+      "path": "src/engineering/stages/package.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.stages.base",
+        "src.validators.v2"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.plan",
+      "path": "src/engineering/stages/plan.py",
+      "imports": []
+    },
+    {
+      "name": "src.engineering.stages.planning",
+      "path": "src/engineering/stages/planning.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.generators",
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.questions",
+      "path": "src/engineering/stages/questions.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.plan",
+        "src.generators",
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.reference",
+      "path": "src/engineering/stages/reference.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.stages.base",
+        "src.generators.base",
+        "src.generators.problem_coder",
+        "src.generators.reference",
+        "src.validators"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.repair",
+      "path": "src/engineering/stages/repair.py",
+      "imports": [
+        "src.engineering.stages.base"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.research",
+      "path": "src/engineering/stages/research.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.generators",
+        "src.generators.research"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.review",
+      "path": "src/engineering/stages/review.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.stages.base",
+        "src.generators.base",
+        "src.generators.review"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.stress_tests",
+      "path": "src/engineering/stages/stress_tests.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.execution",
+        "src.engineering.stages.base"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.tests",
+      "path": "src/engineering/stages/tests.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.reference"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.validation",
+      "path": "src/engineering/stages/validation.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.repair",
+        "src.validators"
+      ]
+    },
+    {
+      "name": "src.engineering.stages",
+      "path": "src/engineering/stages/__init__.py",
+      "imports": [
+        "src.engineering.stages.acquisition",
+        "src.engineering.stages.algorithm",
+        "src.engineering.stages.assembly",
+        "src.engineering.stages.base",
+        "src.engineering.stages.boilerplate",
+        "src.engineering.stages.hidden_tests",
+        "src.engineering.stages.intent",
+        "src.engineering.stages.metadata",
+        "src.engineering.stages.package",
+        "src.engineering.stages.planning",
+        "src.engineering.stages.questions",
+        "src.engineering.stages.reference",
+        "src.engineering.stages.repair",
+        "src.engineering.stages.research",
+        "src.engineering.stages.review",
+        "src.engineering.stages.stress_tests",
+        "src.engineering.stages.tests",
+        "src.engineering.stages.validation"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.acquire.engine",
+      "path": "src/engineering/stages/acquire/engine.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.stages.acquire.modes",
+        "src.engineering.stages.acquire.repositories"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.acquire.modes",
+      "path": "src/engineering/stages/acquire/modes.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.stages.acquire.repositories"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.acquire.repositories",
+      "path": "src/engineering/stages/acquire/repositories.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.knowledge"
+      ]
+    },
+    {
+      "name": "src.engineering.stages.acquire",
+      "path": "src/engineering/stages/acquire/__init__.py",
+      "imports": [
+        "src.engineering.stages.acquire.engine",
+        "src.engineering.stages.acquire.repositories"
+      ]
+    },
+    {
+      "name": "src.execution.compiler",
+      "path": "src/execution/compiler.py",
+      "imports": []
+    },
+    {
+      "name": "src.execution.coverage",
+      "path": "src/execution/coverage.py",
+      "imports": []
+    },
+    {
+      "name": "src.execution",
+      "path": "src/execution/__init__.py",
+      "imports": [
+        "src.execution.compiler",
+        "src.execution.coverage"
+      ]
+    },
+    {
+      "name": "src.generators.assessment",
+      "path": "src/generators/assessment.py",
+      "imports": [
+        "src.generators.base",
+        "src.generators.contracts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.base",
+      "path": "src/generators/base.py",
+      "imports": [
+        "src.core.base",
+        "src.prompts",
+        "src.providers",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "src.generators.contracts",
+      "path": "src/generators/contracts.py",
+      "imports": []
+    },
+    {
+      "name": "src.generators.intent",
+      "path": "src/generators/intent.py",
+      "imports": [
+        "src.generators.base",
+        "src.generators.contracts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.metadata",
+      "path": "src/generators/metadata.py",
+      "imports": [
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.planner",
+      "path": "src/generators/planner.py",
+      "imports": [
+        "src.generators.base",
+        "src.generators.contracts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.problem_coder",
+      "path": "src/generators/problem_coder.py",
+      "imports": [
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.questions",
+      "path": "src/generators/questions.py",
+      "imports": [
+        "src.generators.base",
+        "src.generators.contracts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.reference",
+      "path": "src/generators/reference.py",
+      "imports": [
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.research",
+      "path": "src/generators/research.py",
+      "imports": [
+        "src.engineering.problems",
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators.review",
+      "path": "src/generators/review.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.generators",
+      "path": "src/generators/__init__.py",
+      "imports": [
+        "src.generators.assessment",
+        "src.generators.base",
+        "src.generators.contracts",
+        "src.generators.intent",
+        "src.generators.metadata",
+        "src.generators.planner",
+        "src.generators.questions",
+        "src.generators.review"
+      ]
+    },
+    {
+      "name": "src.knowledge.base",
+      "path": "src/knowledge/base.py",
+      "imports": []
+    },
+    {
+      "name": "src.knowledge.concepts",
+      "path": "src/knowledge/concepts.py",
+      "imports": [
+        "src.knowledge.base"
+      ]
+    },
+    {
+      "name": "src.knowledge.registry",
+      "path": "src/knowledge/registry.py",
+      "imports": [
+        "src.knowledge.base",
+        "src.knowledge.concepts",
+        "src.knowledge.gfg.adapter",
+        "src.knowledge.hackerrank.adapter",
+        "src.knowledge.leetcode.adapter"
+      ]
+    },
+    {
+      "name": "src.knowledge",
+      "path": "src/knowledge/__init__.py",
+      "imports": [
+        "src.knowledge.base",
+        "src.knowledge.concepts",
+        "src.knowledge.registry"
+      ]
+    },
+    {
+      "name": "src.knowledge.gfg.adapter",
+      "path": "src/knowledge/gfg/adapter.py",
+      "imports": [
+        "src.knowledge.base"
+      ]
+    },
+    {
+      "name": "src.knowledge.gfg",
+      "path": "src/knowledge/gfg/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "src.knowledge.hackerrank.adapter",
+      "path": "src/knowledge/hackerrank/adapter.py",
+      "imports": [
+        "src.knowledge.base"
+      ]
+    },
+    {
+      "name": "src.knowledge.hackerrank",
+      "path": "src/knowledge/hackerrank/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "src.knowledge.leetcode.adapter",
+      "path": "src/knowledge/leetcode/adapter.py",
+      "imports": [
+        "src.engineering.problems",
+        "src.knowledge.base"
+      ]
+    },
+    {
+      "name": "src.knowledge.leetcode",
+      "path": "src/knowledge/leetcode/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "src.models.assessment",
+      "path": "src/models/assessment.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.models.blueprint",
+        "src.models.question"
+      ]
+    },
+    {
+      "name": "src.models.blueprint",
+      "path": "src/models/blueprint.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.models.learning",
+        "src.models.organization",
+        "src.models.question"
+      ]
+    },
+    {
+      "name": "src.models.export",
+      "path": "src/models/export.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.learning",
+      "path": "src/models/learning.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.organization",
+      "path": "src/models/organization.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.prompt",
+      "path": "src/models/prompt.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.question",
+      "path": "src/models/question.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.models.testcase"
+      ]
+    },
+    {
+      "name": "src.models.review",
+      "path": "src/models/review.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.template",
+      "path": "src/models/template.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.testcase",
+      "path": "src/models/testcase.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.validation",
+      "path": "src/models/validation.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models.workflow",
+      "path": "src/models/workflow.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.models",
+      "path": "src/models/__init__.py",
+      "imports": [
+        "src.models.assessment",
+        "src.models.blueprint",
+        "src.models.export",
+        "src.models.learning",
+        "src.models.organization",
+        "src.models.prompt",
+        "src.models.question",
+        "src.models.review",
+        "src.models.template",
+        "src.models.testcase",
+        "src.models.validation",
+        "src.models.workflow"
+      ]
+    },
+    {
+      "name": "src.observability.tracer",
+      "path": "src/observability/tracer.py",
+      "imports": []
+    },
+    {
+      "name": "src.observability",
+      "path": "src/observability/__init__.py",
+      "imports": [
+        "src.observability.tracer"
+      ]
+    },
+    {
+      "name": "src.orchestrator",
+      "path": "src/orchestrator/__init__.py",
+      "imports": [
+        "src.engineering"
+      ]
+    },
+    {
+      "name": "src.originality.semantic_similarity",
+      "path": "src/originality/semantic_similarity.py",
+      "imports": []
+    },
+    {
+      "name": "src.originality",
+      "path": "src/originality/__init__.py",
+      "imports": [
+        "src.originality.semantic_similarity"
+      ]
+    },
+    {
+      "name": "src.prompts.errors",
+      "path": "src/prompts/errors.py",
+      "imports": []
+    },
+    {
+      "name": "src.prompts.loader",
+      "path": "src/prompts/loader.py",
+      "imports": [
+        "src.models.prompt",
+        "src.prompts.errors",
+        "src.prompts.registry"
+      ]
+    },
+    {
+      "name": "src.prompts.registry",
+      "path": "src/prompts/registry.py",
+      "imports": [
+        "src.prompts.errors"
+      ]
+    },
+    {
+      "name": "src.prompts.renderer",
+      "path": "src/prompts/renderer.py",
+      "imports": [
+        "src.models.prompt",
+        "src.prompts.errors"
+      ]
+    },
+    {
+      "name": "src.prompts",
+      "path": "src/prompts/__init__.py",
+      "imports": [
+        "src.prompts.errors",
+        "src.prompts.loader",
+        "src.prompts.registry",
+        "src.prompts.renderer"
+      ]
+    },
+    {
+      "name": "src.providers.anthropic",
+      "path": "src/providers/anthropic.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "src.providers.base",
+      "path": "src/providers/base.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants"
+      ]
+    },
+    {
+      "name": "src.providers.deepseek",
+      "path": "src/providers/deepseek.py",
+      "imports": [
+        "src.core.constants",
+        "src.providers.base",
+        "src.providers.openai"
+      ]
+    },
+    {
+      "name": "src.providers.factory",
+      "path": "src/providers/factory.py",
+      "imports": [
+        "src.config",
+        "src.core.constants",
+        "src.providers.anthropic",
+        "src.providers.base",
+        "src.providers.deepseek",
+        "src.providers.google",
+        "src.providers.mock",
+        "src.providers.openai",
+        "src.providers.openrouter"
+      ]
+    },
+    {
+      "name": "src.providers.gemini",
+      "path": "src/providers/gemini.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "src.providers.google",
+      "path": "src/providers/google.py",
+      "imports": [
+        "src.core.constants",
+        "src.providers.gemini"
+      ]
+    },
+    {
+      "name": "src.providers.mock",
+      "path": "src/providers/mock.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.engineering.problems",
+        "src.engineering.stages.reference",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "src.providers.openai",
+      "path": "src/providers/openai.py",
+      "imports": [
+        "src.core.base",
+        "src.core.constants",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "src.providers.openrouter",
+      "path": "src/providers/openrouter.py",
+      "imports": [
+        "src.core.constants",
+        "src.providers.base",
+        "src.providers.openai"
+      ]
+    },
+    {
+      "name": "src.providers",
+      "path": "src/providers/__init__.py",
+      "imports": [
+        "src.providers.base",
+        "src.providers.deepseek",
+        "src.providers.factory",
+        "src.providers.gemini",
+        "src.providers.google",
+        "src.providers.mock",
+        "src.providers.openrouter"
+      ]
+    },
+    {
+      "name": "src.research.assessment_planner",
+      "path": "src/research/assessment_planner.py",
+      "imports": [
+        "src.generators.contracts"
+      ]
+    },
+    {
+      "name": "src.research.knowledge_builder",
+      "path": "src/research/knowledge_builder.py",
+      "imports": [
+        "src.engineering.stages.reference",
+        "src.knowledge.base",
+        "src.knowledge.concepts",
+        "src.knowledge.registry"
+      ]
+    },
+    {
+      "name": "src.research",
+      "path": "src/research/__init__.py",
+      "imports": [
+        "src.research.assessment_planner",
+        "src.research.knowledge_builder"
+      ]
+    },
+    {
+      "name": "src.reviewers",
+      "path": "src/reviewers/__init__.py",
+      "imports": [
+        "src.generators.base",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "src.storage.sessions",
+      "path": "src/storage/sessions.py",
+      "imports": []
+    },
+    {
+      "name": "src.storage",
+      "path": "src/storage/__init__.py",
+      "imports": [
+        "src.storage.sessions"
+      ]
+    },
+    {
+      "name": "src.validators.assessment",
+      "path": "src/validators/assessment.py",
+      "imports": [
+        "src.validators.consistency",
+        "src.validators.schema"
+      ]
+    },
+    {
+      "name": "src.validators.consistency",
+      "path": "src/validators/consistency.py",
+      "imports": []
+    },
+    {
+      "name": "src.validators.difficulty_validator",
+      "path": "src/validators/difficulty_validator.py",
+      "imports": []
+    },
+    {
+      "name": "src.validators.executor",
+      "path": "src/validators/executor.py",
+      "imports": []
+    },
+    {
+      "name": "src.validators.schema",
+      "path": "src/validators/schema.py",
+      "imports": []
+    },
+    {
+      "name": "src.validators.v2",
+      "path": "src/validators/v2.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.validators.assessment"
+      ]
+    },
+    {
+      "name": "src.validators",
+      "path": "src/validators/__init__.py",
+      "imports": [
+        "src.validators.assessment",
+        "src.validators.consistency",
+        "src.validators.difficulty_validator",
+        "src.validators.executor",
+        "src.validators.schema"
+      ]
+    },
+    {
+      "name": "src.vector.store",
+      "path": "src/vector/store.py",
+      "imports": []
+    },
+    {
+      "name": "src.vector",
+      "path": "src/vector/__init__.py",
+      "imports": [
+        "src.vector.store"
+      ]
+    },
+    {
+      "name": "tests",
+      "path": "tests/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "tests.fixtures.assessment",
+      "path": "tests/fixtures/assessment.py",
+      "imports": []
+    },
+    {
+      "name": "tests.fixtures",
+      "path": "tests/fixtures/__init__.py",
+      "imports": []
+    },
+    {
+      "name": "tests.unit.test_acquisition_engine",
+      "path": "tests/unit/test_acquisition_engine.py",
+      "imports": [
+        "src.engineering",
+        "src.engineering.stages.acquire.engine",
+        "src.engineering.stages.acquire.repositories",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "tests.unit.test_api",
+      "path": "tests/unit/test_api.py",
+      "imports": [
+        "src.api.app",
+        "src.providers",
+        "tests.fixtures.assessment"
+      ]
+    },
+    {
+      "name": "tests.unit.test_boilerplate",
+      "path": "tests/unit/test_boilerplate.py",
+      "imports": [
+        "src.engineering.stages.boilerplate"
+      ]
+    },
+    {
+      "name": "tests.unit.test_core_base",
+      "path": "tests/unit/test_core_base.py",
+      "imports": [
+        "src.core.base"
+      ]
+    },
+    {
+      "name": "tests.unit.test_gates",
+      "path": "tests/unit/test_gates.py",
+      "imports": [
+        "src.engineering",
+        "src.engineering.contracts",
+        "src.engineering.gates",
+        "src.engineering.stages",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "tests.unit.test_generators",
+      "path": "tests/unit/test_generators.py",
+      "imports": [
+        "src.generators",
+        "src.prompts",
+        "src.providers",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "tests.unit.test_graph_pipeline",
+      "path": "tests/unit/test_graph_pipeline.py",
+      "imports": [
+        "src.engineering.graph_pipeline",
+        "src.engineering.pipeline",
+        "src.engineering.router",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "tests.unit.test_hidden_stress_tests",
+      "path": "tests/unit/test_hidden_stress_tests.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.engineering.execution",
+        "src.engineering.stages.hidden_tests",
+        "src.engineering.stages.stress_tests"
+      ]
+    },
+    {
+      "name": "tests.unit.test_knowledge_adapters",
+      "path": "tests/unit/test_knowledge_adapters.py",
+      "imports": [
+        "src.engineering.stages.acquire.repositories",
+        "src.knowledge",
+        "src.knowledge.gfg.adapter",
+        "src.knowledge.hackerrank.adapter",
+        "src.knowledge.leetcode.adapter"
+      ]
+    },
+    {
+      "name": "tests.unit.test_knowledge_builder",
+      "path": "tests/unit/test_knowledge_builder.py",
+      "imports": [
+        "src.knowledge.base",
+        "src.research.knowledge_builder"
+      ]
+    },
+    {
+      "name": "tests.unit.test_lc236",
+      "path": "tests/unit/test_lc236.py",
+      "imports": [
+        "src.engineering.pipeline",
+        "src.engineering.problems",
+        "src.engineering.stages.reference",
+        "src.providers",
+        "src.validators"
+      ]
+    },
+    {
+      "name": "tests.unit.test_models",
+      "path": "tests/unit/test_models.py",
+      "imports": [
+        "src.core.constants",
+        "src.models",
+        "src.models.testcase"
+      ]
+    },
+    {
+      "name": "tests.unit.test_pipeline",
+      "path": "tests/unit/test_pipeline.py",
+      "imports": [
+        "src.orchestrator",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "tests.unit.test_prompt_engine",
+      "path": "tests/unit/test_prompt_engine.py",
+      "imports": [
+        "src.prompts",
+        "src.prompts.renderer"
+      ]
+    },
+    {
+      "name": "tests.unit.test_providers",
+      "path": "tests/unit/test_providers.py",
+      "imports": [
+        "src.config",
+        "src.core.constants",
+        "src.providers",
+        "src.providers.base",
+        "src.providers.factory",
+        "src.providers.google"
+      ]
+    },
+    {
+      "name": "tests.unit.test_reference",
+      "path": "tests/unit/test_reference.py",
+      "imports": [
+        "src.engineering.stages.base",
+        "src.engineering.stages.reference",
+        "src.prompts",
+        "src.providers"
+      ]
+    },
+    {
+      "name": "tests.unit.test_review_agents",
+      "path": "tests/unit/test_review_agents.py",
+      "imports": [
+        "src.engineering.contracts",
+        "src.generators.review"
+      ]
+    },
+    {
+      "name": "tests.unit.test_router",
+      "path": "tests/unit/test_router.py",
+      "imports": [
+        "src.engineering",
+        "src.engineering.contracts",
+        "src.engineering.router",
+        "src.providers",
+        "src.providers.base"
+      ]
+    },
+    {
+      "name": "tests.unit.test_supporting_services",
+      "path": "tests/unit/test_supporting_services.py",
+      "imports": [
+        "src.cache",
+        "src.observability",
+        "src.originality.semantic_similarity",
+        "src.storage",
+        "src.validators.difficulty_validator",
+        "src.vector"
+      ]
+    },
+    {
+      "name": "tests.unit.test_v2_validation",
+      "path": "tests/unit/test_v2_validation.py",
+      "imports": [
+        "src.engineering",
+        "src.engineering.contracts",
+        "src.providers",
+        "src.validators.v2"
+      ]
+    },
+    {
+      "name": "tests.unit.test_validators",
+      "path": "tests/unit/test_validators.py",
+      "imports": [
+        "src.validators",
+        "tests.fixtures.assessment"
+      ]
+    },
+    {
+      "name": "tests.unit",
+      "path": "tests/unit/__init__.py",
+      "imports": []
+    }
+  ],
+  "import_graph": {
+    "evaluate_live_pipeline": [
+      "src.orchestrator",
+      "src.prompts",
+      "src.providers",
+      "src.validators"
+    ],
+    "verify_pdf_assessment": [
+      "src.validators"
+    ],
+    "agents": [],
+    "agents.repository_intelligence.analyzer": [],
+    "agents.repository_intelligence.cli": [
+      "agents.repository_intelligence.analyzer",
+      "agents.repository_intelligence.manifest",
+      "agents.repository_intelligence.planner",
+      "agents.repository_intelligence.scanner"
+    ],
+    "agents.repository_intelligence.manifest": [],
+    "agents.repository_intelligence.planner": [
+      "agents.repository_intelligence.manifest"
+    ],
+    "agents.repository_intelligence.scanner": [],
+    "agents.repository_intelligence": [
+      "agents.repository_intelligence.analyzer",
+      "agents.repository_intelligence.manifest",
+      "agents.repository_intelligence.planner",
+      "agents.repository_intelligence.scanner"
+    ],
+    "agents.repository_intelligence.__main__": [
+      "agents.repository_intelligence.cli"
+    ],
+    "scripts.check_providers": [
+      "src.config",
+      "src.providers.base",
+      "src.providers.factory"
+    ],
+    "src.config": [],
+    "src.main": [
+      "src.config"
+    ],
+    "src": [],
+    "src.api.app": [
+      "src.api.envelope",
+      "src.api.router",
+      "src.config",
+      "src.prompts",
+      "src.providers"
+    ],
+    "src.api.envelope": [],
+    "src.api.router": [
+      "src.api.envelope",
+      "src.config",
+      "src.engineering",
+      "src.engineering.contracts",
+      "src.engineering.graph_pipeline",
+      "src.engineering.stages.review",
+      "src.orchestrator",
+      "src.providers",
+      "src.validators",
+      "src.validators.executor",
+      "src.validators.v2"
+    ],
+    "src.api": [
+      "src.api.app",
+      "src.api.envelope"
+    ],
+    "src.authoring.assessment_json_builder": [
+      "src.validators"
+    ],
+    "src.authoring.constraint_generator": [
+      "src.knowledge.concepts"
+    ],
+    "src.authoring.example_generator": [
+      "src.engineering.stages.reference"
+    ],
+    "src.authoring.explanation_generator": [],
+    "src.authoring.story_generator": [],
+    "src.authoring": [
+      "src.authoring.assessment_json_builder",
+      "src.authoring.constraint_generator",
+      "src.authoring.example_generator",
+      "src.authoring.explanation_generator",
+      "src.authoring.story_generator"
+    ],
+    "src.cache.cache": [],
+    "src.cache": [
+      "src.cache.cache"
+    ],
+    "src.core.base": [],
+    "src.core.constants": [],
+    "src.core": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.engineering.contracts": [],
+    "src.engineering.execution": [
+      "src.validators.executor"
+    ],
+    "src.engineering.gates": [
+      "src.engineering.stages.base"
+    ],
+    "src.engineering.graph_pipeline": [
+      "src.config",
+      "src.engineering.contracts",
+      "src.engineering.gates",
+      "src.engineering.pipeline",
+      "src.engineering.router",
+      "src.engineering.stages",
+      "src.generators.base",
+      "src.prompts",
+      "src.providers"
+    ],
+    "src.engineering.pipeline": [
+      "src.config",
+      "src.engineering.contracts",
+      "src.engineering.gates",
+      "src.engineering.router",
+      "src.engineering.stages",
+      "src.generators.base",
+      "src.prompts",
+      "src.providers"
+    ],
+    "src.engineering.problems": [],
+    "src.engineering.router": [
+      "src.config",
+      "src.core.constants",
+      "src.engineering.contracts",
+      "src.providers"
+    ],
+    "src.engineering": [
+      "src.engineering.contracts",
+      "src.engineering.pipeline",
+      "src.engineering.router"
+    ],
+    "src.engineering.stages.acquisition": [
+      "src.engineering.contracts",
+      "src.engineering.stages.acquire.engine",
+      "src.engineering.stages.base",
+      "src.engineering.stages.plan",
+      "src.generators.contracts"
+    ],
+    "src.engineering.stages.algorithm": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.plan",
+      "src.generators.contracts"
+    ],
+    "src.engineering.stages.assembly": [
+      "src.engineering.stages.base",
+      "src.generators"
+    ],
+    "src.engineering.stages.base": [
+      "src.config",
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.engineering.stages.boilerplate": [
+      "src.engineering.stages.base"
+    ],
+    "src.engineering.stages.extractors": [],
+    "src.engineering.stages.hidden_tests": [
+      "src.engineering.contracts",
+      "src.engineering.execution",
+      "src.engineering.stages.base"
+    ],
+    "src.engineering.stages.intent": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.extractors",
+      "src.generators",
+      "src.generators.contracts"
+    ],
+    "src.engineering.stages.metadata": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.extractors",
+      "src.generators",
+      "src.generators.contracts"
+    ],
+    "src.engineering.stages.package": [
+      "src.engineering.contracts",
+      "src.engineering.stages.base",
+      "src.validators.v2"
+    ],
+    "src.engineering.stages.plan": [],
+    "src.engineering.stages.planning": [
+      "src.engineering.stages.base",
+      "src.generators",
+      "src.generators.contracts"
+    ],
+    "src.engineering.stages.questions": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.plan",
+      "src.generators",
+      "src.generators.contracts"
+    ],
+    "src.engineering.stages.reference": [
+      "src.engineering.contracts",
+      "src.engineering.stages.base",
+      "src.generators.base",
+      "src.generators.problem_coder",
+      "src.generators.reference",
+      "src.validators"
+    ],
+    "src.engineering.stages.repair": [
+      "src.engineering.stages.base"
+    ],
+    "src.engineering.stages.research": [
+      "src.engineering.stages.base",
+      "src.generators",
+      "src.generators.research"
+    ],
+    "src.engineering.stages.review": [
+      "src.engineering.contracts",
+      "src.engineering.stages.base",
+      "src.generators.base",
+      "src.generators.review"
+    ],
+    "src.engineering.stages.stress_tests": [
+      "src.engineering.contracts",
+      "src.engineering.execution",
+      "src.engineering.stages.base"
+    ],
+    "src.engineering.stages.tests": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.reference"
+    ],
+    "src.engineering.stages.validation": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.repair",
+      "src.validators"
+    ],
+    "src.engineering.stages": [
+      "src.engineering.stages.acquisition",
+      "src.engineering.stages.algorithm",
+      "src.engineering.stages.assembly",
+      "src.engineering.stages.base",
+      "src.engineering.stages.boilerplate",
+      "src.engineering.stages.hidden_tests",
+      "src.engineering.stages.intent",
+      "src.engineering.stages.metadata",
+      "src.engineering.stages.package",
+      "src.engineering.stages.planning",
+      "src.engineering.stages.questions",
+      "src.engineering.stages.reference",
+      "src.engineering.stages.repair",
+      "src.engineering.stages.research",
+      "src.engineering.stages.review",
+      "src.engineering.stages.stress_tests",
+      "src.engineering.stages.tests",
+      "src.engineering.stages.validation"
+    ],
+    "src.engineering.stages.acquire.engine": [
+      "src.engineering.contracts",
+      "src.engineering.stages.acquire.modes",
+      "src.engineering.stages.acquire.repositories"
+    ],
+    "src.engineering.stages.acquire.modes": [
+      "src.engineering.contracts",
+      "src.engineering.stages.acquire.repositories"
+    ],
+    "src.engineering.stages.acquire.repositories": [
+      "src.engineering.contracts",
+      "src.knowledge"
+    ],
+    "src.engineering.stages.acquire": [
+      "src.engineering.stages.acquire.engine",
+      "src.engineering.stages.acquire.repositories"
+    ],
+    "src.execution.compiler": [],
+    "src.execution.coverage": [],
+    "src.execution": [
+      "src.execution.compiler",
+      "src.execution.coverage"
+    ],
+    "src.generators.assessment": [
+      "src.generators.base",
+      "src.generators.contracts",
+      "src.providers"
+    ],
+    "src.generators.base": [
+      "src.core.base",
+      "src.prompts",
+      "src.providers",
+      "src.providers.base"
+    ],
+    "src.generators.contracts": [],
+    "src.generators.intent": [
+      "src.generators.base",
+      "src.generators.contracts",
+      "src.providers"
+    ],
+    "src.generators.metadata": [
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.generators.planner": [
+      "src.generators.base",
+      "src.generators.contracts",
+      "src.providers"
+    ],
+    "src.generators.problem_coder": [
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.generators.questions": [
+      "src.generators.base",
+      "src.generators.contracts",
+      "src.providers"
+    ],
+    "src.generators.reference": [
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.generators.research": [
+      "src.engineering.problems",
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.generators.review": [
+      "src.engineering.contracts",
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.generators": [
+      "src.generators.assessment",
+      "src.generators.base",
+      "src.generators.contracts",
+      "src.generators.intent",
+      "src.generators.metadata",
+      "src.generators.planner",
+      "src.generators.questions",
+      "src.generators.review"
+    ],
+    "src.knowledge.base": [],
+    "src.knowledge.concepts": [
+      "src.knowledge.base"
+    ],
+    "src.knowledge.registry": [
+      "src.knowledge.base",
+      "src.knowledge.concepts",
+      "src.knowledge.gfg.adapter",
+      "src.knowledge.hackerrank.adapter",
+      "src.knowledge.leetcode.adapter"
+    ],
+    "src.knowledge": [
+      "src.knowledge.base",
+      "src.knowledge.concepts",
+      "src.knowledge.registry"
+    ],
+    "src.knowledge.gfg.adapter": [
+      "src.knowledge.base"
+    ],
+    "src.knowledge.gfg": [],
+    "src.knowledge.hackerrank.adapter": [
+      "src.knowledge.base"
+    ],
+    "src.knowledge.hackerrank": [],
+    "src.knowledge.leetcode.adapter": [
+      "src.engineering.problems",
+      "src.knowledge.base"
+    ],
+    "src.knowledge.leetcode": [],
+    "src.models.assessment": [
+      "src.core.base",
+      "src.core.constants",
+      "src.models.blueprint",
+      "src.models.question"
+    ],
+    "src.models.blueprint": [
+      "src.core.base",
+      "src.core.constants",
+      "src.models.learning",
+      "src.models.organization",
+      "src.models.question"
+    ],
+    "src.models.export": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.learning": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.organization": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.prompt": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.question": [
+      "src.core.base",
+      "src.core.constants",
+      "src.models.testcase"
+    ],
+    "src.models.review": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.template": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.testcase": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.validation": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models.workflow": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.models": [
+      "src.models.assessment",
+      "src.models.blueprint",
+      "src.models.export",
+      "src.models.learning",
+      "src.models.organization",
+      "src.models.prompt",
+      "src.models.question",
+      "src.models.review",
+      "src.models.template",
+      "src.models.testcase",
+      "src.models.validation",
+      "src.models.workflow"
+    ],
+    "src.observability.tracer": [],
+    "src.observability": [
+      "src.observability.tracer"
+    ],
+    "src.orchestrator": [
+      "src.engineering"
+    ],
+    "src.originality.semantic_similarity": [],
+    "src.originality": [
+      "src.originality.semantic_similarity"
+    ],
+    "src.prompts.errors": [],
+    "src.prompts.loader": [
+      "src.models.prompt",
+      "src.prompts.errors",
+      "src.prompts.registry"
+    ],
+    "src.prompts.registry": [
+      "src.prompts.errors"
+    ],
+    "src.prompts.renderer": [
+      "src.models.prompt",
+      "src.prompts.errors"
+    ],
+    "src.prompts": [
+      "src.prompts.errors",
+      "src.prompts.loader",
+      "src.prompts.registry",
+      "src.prompts.renderer"
+    ],
+    "src.providers.anthropic": [
+      "src.core.base",
+      "src.core.constants",
+      "src.providers.base"
+    ],
+    "src.providers.base": [
+      "src.core.base",
+      "src.core.constants"
+    ],
+    "src.providers.deepseek": [
+      "src.core.constants",
+      "src.providers.base",
+      "src.providers.openai"
+    ],
+    "src.providers.factory": [
+      "src.config",
+      "src.core.constants",
+      "src.providers.anthropic",
+      "src.providers.base",
+      "src.providers.deepseek",
+      "src.providers.google",
+      "src.providers.mock",
+      "src.providers.openai",
+      "src.providers.openrouter"
+    ],
+    "src.providers.gemini": [
+      "src.core.base",
+      "src.core.constants",
+      "src.providers.base"
+    ],
+    "src.providers.google": [
+      "src.core.constants",
+      "src.providers.gemini"
+    ],
+    "src.providers.mock": [
+      "src.core.base",
+      "src.core.constants",
+      "src.engineering.problems",
+      "src.engineering.stages.reference",
+      "src.providers.base"
+    ],
+    "src.providers.openai": [
+      "src.core.base",
+      "src.core.constants",
+      "src.providers.base"
+    ],
+    "src.providers.openrouter": [
+      "src.core.constants",
+      "src.providers.base",
+      "src.providers.openai"
+    ],
+    "src.providers": [
+      "src.providers.base",
+      "src.providers.deepseek",
+      "src.providers.factory",
+      "src.providers.gemini",
+      "src.providers.google",
+      "src.providers.mock",
+      "src.providers.openrouter"
+    ],
+    "src.research.assessment_planner": [
+      "src.generators.contracts"
+    ],
+    "src.research.knowledge_builder": [
+      "src.engineering.stages.reference",
+      "src.knowledge.base",
+      "src.knowledge.concepts",
+      "src.knowledge.registry"
+    ],
+    "src.research": [
+      "src.research.assessment_planner",
+      "src.research.knowledge_builder"
+    ],
+    "src.reviewers": [
+      "src.generators.base",
+      "src.providers"
+    ],
+    "src.storage.sessions": [],
+    "src.storage": [
+      "src.storage.sessions"
+    ],
+    "src.validators.assessment": [
+      "src.validators.consistency",
+      "src.validators.schema"
+    ],
+    "src.validators.consistency": [],
+    "src.validators.difficulty_validator": [],
+    "src.validators.executor": [],
+    "src.validators.schema": [],
+    "src.validators.v2": [
+      "src.engineering.contracts",
+      "src.validators.assessment"
+    ],
+    "src.validators": [
+      "src.validators.assessment",
+      "src.validators.consistency",
+      "src.validators.difficulty_validator",
+      "src.validators.executor",
+      "src.validators.schema"
+    ],
+    "src.vector.store": [],
+    "src.vector": [
+      "src.vector.store"
+    ],
+    "tests": [],
+    "tests.fixtures.assessment": [],
+    "tests.fixtures": [],
+    "tests.unit.test_acquisition_engine": [
+      "src.engineering",
+      "src.engineering.stages.acquire.engine",
+      "src.engineering.stages.acquire.repositories",
+      "src.prompts",
+      "src.providers"
+    ],
+    "tests.unit.test_api": [
+      "src.api.app",
+      "src.providers",
+      "tests.fixtures.assessment"
+    ],
+    "tests.unit.test_boilerplate": [
+      "src.engineering.stages.boilerplate"
+    ],
+    "tests.unit.test_core_base": [
+      "src.core.base"
+    ],
+    "tests.unit.test_gates": [
+      "src.engineering",
+      "src.engineering.contracts",
+      "src.engineering.gates",
+      "src.engineering.stages",
+      "src.prompts",
+      "src.providers"
+    ],
+    "tests.unit.test_generators": [
+      "src.generators",
+      "src.prompts",
+      "src.providers",
+      "src.providers.base"
+    ],
+    "tests.unit.test_graph_pipeline": [
+      "src.engineering.graph_pipeline",
+      "src.engineering.pipeline",
+      "src.engineering.router",
+      "src.prompts",
+      "src.providers"
+    ],
+    "tests.unit.test_hidden_stress_tests": [
+      "src.engineering.contracts",
+      "src.engineering.execution",
+      "src.engineering.stages.hidden_tests",
+      "src.engineering.stages.stress_tests"
+    ],
+    "tests.unit.test_knowledge_adapters": [
+      "src.engineering.stages.acquire.repositories",
+      "src.knowledge",
+      "src.knowledge.gfg.adapter",
+      "src.knowledge.hackerrank.adapter",
+      "src.knowledge.leetcode.adapter"
+    ],
+    "tests.unit.test_knowledge_builder": [
+      "src.knowledge.base",
+      "src.research.knowledge_builder"
+    ],
+    "tests.unit.test_lc236": [
+      "src.engineering.pipeline",
+      "src.engineering.problems",
+      "src.engineering.stages.reference",
+      "src.providers",
+      "src.validators"
+    ],
+    "tests.unit.test_models": [
+      "src.core.constants",
+      "src.models",
+      "src.models.testcase"
+    ],
+    "tests.unit.test_pipeline": [
+      "src.orchestrator",
+      "src.prompts",
+      "src.providers"
+    ],
+    "tests.unit.test_prompt_engine": [
+      "src.prompts",
+      "src.prompts.renderer"
+    ],
+    "tests.unit.test_providers": [
+      "src.config",
+      "src.core.constants",
+      "src.providers",
+      "src.providers.base",
+      "src.providers.factory",
+      "src.providers.google"
+    ],
+    "tests.unit.test_reference": [
+      "src.engineering.stages.base",
+      "src.engineering.stages.reference",
+      "src.prompts",
+      "src.providers"
+    ],
+    "tests.unit.test_review_agents": [
+      "src.engineering.contracts",
+      "src.generators.review"
+    ],
+    "tests.unit.test_router": [
+      "src.engineering",
+      "src.engineering.contracts",
+      "src.engineering.router",
+      "src.providers",
+      "src.providers.base"
+    ],
+    "tests.unit.test_supporting_services": [
+      "src.cache",
+      "src.observability",
+      "src.originality.semantic_similarity",
+      "src.storage",
+      "src.validators.difficulty_validator",
+      "src.vector"
+    ],
+    "tests.unit.test_v2_validation": [
+      "src.engineering",
+      "src.engineering.contracts",
+      "src.providers",
+      "src.validators.v2"
+    ],
+    "tests.unit.test_validators": [
+      "src.validators",
+      "tests.fixtures.assessment"
+    ],
+    "tests.unit": []
+  },
+  "cycles": [
+    [
+      "src.engineering.stages.base",
+      "src.generators.base",
+      "src.providers",
+      "src.providers.factory",
+      "src.providers.mock",
+      "src.engineering.stages.reference",
+      "src.engineering.stages.base"
+    ],
+    [
+      "src.generators.base",
+      "src.providers",
+      "src.providers.factory",
+      "src.providers.mock",
+      "src.engineering.stages.reference",
+      "src.generators.base"
+    ],
+    [
+      "src.generators.base",
+      "src.providers",
+      "src.providers.factory",
+      "src.providers.mock",
+      "src.engineering.stages.reference",
+      "src.generators.problem_coder",
+      "src.generators.base"
+    ],
+    [
+      "src.providers",
+      "src.providers.factory",
+      "src.providers.mock",
+      "src.engineering.stages.reference",
+      "src.generators.problem_coder",
+      "src.providers"
+    ],
+    [
+      "src.generators.base",
+      "src.providers",
+      "src.providers.factory",
+      "src.providers.mock",
+      "src.engineering.stages.reference",
+      "src.generators.reference",
+      "src.generators.base"
+    ],
+    [
+      "src.providers",
+      "src.providers.factory",
+      "src.providers.mock",
+      "src.engineering.stages.reference",
+      "src.generators.reference",
+      "src.providers"
+    ]
+  ],
+  "totals": {
+    "files": 233,
+    "python_files": 160,
+    "lines": 53925,
+    "loc": 33467,
+    "stub_files": 32
+  }
+}

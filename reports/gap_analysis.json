@@ -1,0 +1,629 @@
+{
+  "target_modules": 40,
+  "coverage": {
+    "implemented": 40,
+    "partial": 0,
+    "stub": 0,
+    "missing": 0,
+    "implemented_pct": 100.0,
+    "completeness_pct": 100.0
+  },
+  "rows": [
+    {
+      "id": "repository_intelligence_agent",
+      "name": "Repository Intelligence Agent",
+      "target_path": "agents/repository_intelligence/",
+      "layer_id": "repository_intelligence",
+      "layer_name": "Repository Intelligence",
+      "status": "IMPLEMENTED",
+      "matched_file": "agents/repository_intelligence/cli.py",
+      "matched_loc": 177,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "intent_analyzer",
+      "name": "Intent Analyzer",
+      "target_path": "src/research/intent_analyzer.py",
+      "layer_id": "layer1_request_understanding",
+      "layer_name": "LAYER 1 — REQUEST UNDERSTANDING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/intent.py",
+      "matched_loc": 53,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "entity_extractor",
+      "name": "Entity Extractor",
+      "target_path": "src/research/entity_extractor.py",
+      "layer_id": "layer1_request_understanding",
+      "layer_name": "LAYER 1 — REQUEST UNDERSTANDING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/extractors.py",
+      "matched_loc": 79,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "platform_resolver",
+      "name": "Platform Resolver",
+      "target_path": "src/research/platform_resolver.py",
+      "layer_id": "layer1_request_understanding",
+      "layer_name": "LAYER 1 — REQUEST UNDERSTANDING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/acquire/repositories.py",
+      "matched_loc": 76,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "problem_identifier",
+      "name": "Problem Identifier",
+      "target_path": "src/research/problem_lookup.py",
+      "layer_id": "layer1_request_understanding",
+      "layer_name": "LAYER 1 — REQUEST UNDERSTANDING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/problems.py",
+      "matched_loc": 253,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "assessment_planner",
+      "name": "Assessment Planner",
+      "target_path": "src/research/assessment_planner.py",
+      "layer_id": "layer1_request_understanding",
+      "layer_name": "LAYER 1 — REQUEST UNDERSTANDING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/research/assessment_planner.py",
+      "matched_loc": 111,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "problem_resolver",
+      "name": "Problem Resolver",
+      "target_path": "src/research/problem_resolver.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/research.py",
+      "matched_loc": 55,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "leetcode_adapter",
+      "name": "LeetCode Adapter",
+      "target_path": "src/knowledge/leetcode/adapter.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/knowledge/leetcode/adapter.py",
+      "matched_loc": 78,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "hackerrank_adapter",
+      "name": "HackerRank Adapter",
+      "target_path": "src/knowledge/hackerrank/adapter.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/knowledge/hackerrank/adapter.py",
+      "matched_loc": 43,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "gfg_adapter",
+      "name": "GeeksForGeeks Adapter",
+      "target_path": "src/knowledge/gfg/adapter.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/knowledge/gfg/adapter.py",
+      "matched_loc": 44,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "context_retrieval_engine",
+      "name": "Context Retrieval Engine",
+      "target_path": "src/research/context_collector.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/acquisition.py",
+      "matched_loc": 40,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "algorithm_understanding_agent",
+      "name": "Algorithm Understanding Agent",
+      "target_path": "src/research/algorithm_extractor.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/algorithm.py",
+      "matched_loc": 72,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "educational_knowledge_builder",
+      "name": "Educational Knowledge Builder",
+      "target_path": "src/research/knowledge_builder.py",
+      "layer_id": "layer2_knowledge_research",
+      "layer_name": "LAYER 2 — KNOWLEDGE & RESEARCH",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/research/knowledge_builder.py",
+      "matched_loc": 72,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "story_generator",
+      "name": "Story Generator",
+      "target_path": "src/authoring/story_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/authoring/story_generator.py",
+      "matched_loc": 90,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "question_author",
+      "name": "Question Writer",
+      "target_path": "src/authoring/question_author.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/questions.py",
+      "matched_loc": 229,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "example_generator",
+      "name": "Example Generator",
+      "target_path": "src/authoring/example_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/authoring/example_generator.py",
+      "matched_loc": 128,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "constraint_generator",
+      "name": "Constraint Generator",
+      "target_path": "src/authoring/constraint_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/authoring/constraint_generator.py",
+      "matched_loc": 70,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "explanation_generator",
+      "name": "Explanation Generator",
+      "target_path": "src/authoring/explanation_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/authoring/explanation_generator.py",
+      "matched_loc": 60,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "starter_code_generator",
+      "name": "Starter Code Generator",
+      "target_path": "src/authoring/starter_code_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/boilerplate.py",
+      "matched_loc": 178,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "reference_solution_generator",
+      "name": "Reference Solution Generator",
+      "target_path": "src/authoring/reference_solution_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/reference.py",
+      "matched_loc": 290,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "testcase_generator",
+      "name": "Testcase Generator",
+      "target_path": "src/authoring/testcase_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/tests.py",
+      "matched_loc": 122,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "hidden_test_generator",
+      "name": "Hidden Test Generator",
+      "target_path": "src/authoring/hidden_test_generator.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/hidden_tests.py",
+      "matched_loc": 122,
+      "matched_stub": false,
+      "missing_features": [
+        "is_sample"
+      ],
+      "notes": [
+        "A substantive current module maps to this responsibility.",
+        "Key features not literal in the matched file: is_sample."
+      ]
+    },
+    {
+      "id": "complexity_analyzer",
+      "name": "Complexity Analyzer",
+      "target_path": "src/authoring/complexity_analyzer.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/algorithm.py",
+      "matched_loc": 72,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "assessment_json_builder",
+      "name": "Assessment JSON Builder",
+      "target_path": "src/authoring/assessment_json_builder.py",
+      "layer_id": "layer3_authoring",
+      "layer_name": "LAYER 3 — ASSESSMENT AUTHORING",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/authoring/assessment_json_builder.py",
+      "matched_loc": 96,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "schema_validator",
+      "name": "Schema Validator",
+      "target_path": "src/validators/schema_validator.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/validators/schema.py",
+      "matched_loc": 82,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "compilation_validator",
+      "name": "Compilation Validator",
+      "target_path": "src/execution/compiler.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/execution/compiler.py",
+      "matched_loc": 72,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "reference_solution_executor",
+      "name": "Reference Solution Executor",
+      "target_path": "src/execution/testcase_runner.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/validators/executor.py",
+      "matched_loc": 139,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "hidden_test_executor",
+      "name": "Hidden Test Executor",
+      "target_path": "src/execution/hidden_test_executor.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/stress_tests.py",
+      "matched_loc": 101,
+      "matched_stub": false,
+      "missing_features": [
+        "hidden"
+      ],
+      "notes": [
+        "A substantive current module maps to this responsibility.",
+        "Key features not literal in the matched file: hidden."
+      ]
+    },
+    {
+      "id": "coverage_analyzer",
+      "name": "Coverage Analyzer",
+      "target_path": "src/execution/coverage.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/execution/coverage.py",
+      "matched_loc": 137,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "difficulty_validator",
+      "name": "Difficulty Validator",
+      "target_path": "src/validators/difficulty_validator.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/validators/difficulty_validator.py",
+      "matched_loc": 172,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "quality_scorer",
+      "name": "Quality Scorer",
+      "target_path": "src/validators/quality_scorer.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/validators/v2.py",
+      "matched_loc": 142,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "originality_checker",
+      "name": "Originality Checker",
+      "target_path": "src/originality/semantic_similarity.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/originality/semantic_similarity.py",
+      "matched_loc": 112,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "release_manager",
+      "name": "Release Manager",
+      "target_path": "src/validators/release_manager.py",
+      "layer_id": "layer4_quality_assurance",
+      "layer_name": "LAYER 4 — QUALITY ASSURANCE",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/stages/package.py",
+      "matched_loc": 138,
+      "matched_stub": false,
+      "missing_features": [
+        "export"
+      ],
+      "notes": [
+        "A substantive current module maps to this responsibility.",
+        "Key features not literal in the matched file: export."
+      ]
+    },
+    {
+      "id": "master_orchestrator",
+      "name": "Master Orchestrator",
+      "target_path": "src/orchestrator/langgraph.py",
+      "layer_id": "orchestration",
+      "layer_name": "MASTER ORCHESTRATOR (LangGraph State)",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/engineering/pipeline.py",
+      "matched_loc": 186,
+      "matched_stub": false,
+      "missing_features": [
+        "state",
+        "langgraph"
+      ],
+      "notes": [
+        "A substantive current module maps to this responsibility.",
+        "Key features not literal in the matched file: state, langgraph."
+      ]
+    },
+    {
+      "id": "llm_provider_layer",
+      "name": "LLM Provider Layer",
+      "target_path": "src/providers/",
+      "layer_id": "supporting_services",
+      "layer_name": "SUPPORTING SERVICES",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/providers/base.py",
+      "matched_loc": 51,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "prompt_library",
+      "name": "Prompt Library",
+      "target_path": "context/prompts/",
+      "layer_id": "supporting_services",
+      "layer_name": "SUPPORTING SERVICES",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/prompts/registry.py",
+      "matched_loc": 120,
+      "matched_stub": false,
+      "missing_features": [
+        "render"
+      ],
+      "notes": [
+        "A substantive current module maps to this responsibility.",
+        "Key features not literal in the matched file: render."
+      ]
+    },
+    {
+      "id": "vector_layer",
+      "name": "Vector Layer (pgvector / Qdrant / Pinecone)",
+      "target_path": "src/vector/",
+      "layer_id": "supporting_services",
+      "layer_name": "SUPPORTING SERVICES",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/vector/store.py",
+      "matched_loc": 151,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "storage_layer",
+      "name": "Storage Layer (PostgreSQL / Redis / Object Storage)",
+      "target_path": "src/storage/",
+      "layer_id": "supporting_services",
+      "layer_name": "SUPPORTING SERVICES",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/storage/sessions.py",
+      "matched_loc": 118,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "observability",
+      "name": "Observability (LangSmith / OpenTelemetry)",
+      "target_path": "src/observability/",
+      "layer_id": "supporting_services",
+      "layer_name": "SUPPORTING SERVICES",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/observability/tracer.py",
+      "matched_loc": 125,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    },
+    {
+      "id": "caching",
+      "name": "Caching (Redis)",
+      "target_path": "src/cache/",
+      "layer_id": "supporting_services",
+      "layer_name": "SUPPORTING SERVICES",
+      "status": "IMPLEMENTED",
+      "matched_file": "src/cache/cache.py",
+      "matched_loc": 90,
+      "matched_stub": false,
+      "missing_features": [],
+      "notes": [
+        "A substantive current module maps to this responsibility."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+"""HackerRank repository adapter package."""

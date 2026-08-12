@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.git/
+.gitignore
+.env
+storage/
+frontend/
+node_modules/
+frontend/node_modules/
+frontend/.next/
